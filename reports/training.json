@@ -1,0 +1,29 @@
+{
+  "train_part": 15900,
+  "control": 3976,
+  "control_by_vertical": {
+    "Goods": 963,
+    "Realty": 900,
+    "Services": 850,
+    "Transport": 1263
+  },
+  "control_without_val": 3975,
+  "full_train": 19876,
+  "validation_without_train": 3617,
+  "pilot_crf": {
+    "O": 472397,
+    "B": 5768,
+    "I": 4024,
+    "unaligned": 19
+  },
+  "full_crf": {
+    "O": 588462,
+    "B": 7259,
+    "I": 5095,
+    "unaligned": 23
+  },
+  "candidates": 37088,
+  "positive_candidates": 7099,
+  "zero_weight_candidates": 633,
+  "unreachable_train": 166
+}

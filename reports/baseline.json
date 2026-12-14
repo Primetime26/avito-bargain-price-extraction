@@ -1,0 +1,95 @@
+{
+  "scores": {
+    "macro": {
+      "precision": 0.6573893515783764,
+      "recall": 0.7552523830616205,
+      "f1": 0.6933129614335855,
+      "candidate_recall": 0.9628404095574217
+    },
+    "micro": {
+      "P": 1308,
+      "T": 1264,
+      "C": 1019,
+      "precision": 0.7790519877675841,
+      "recall": 0.8061708860759493,
+      "f1": 0.7923794712286159,
+      "false_positives": 196,
+      "missed": 152,
+      "wrong_price": 93,
+      "boundary": 15,
+      "candidate_hits": 1238,
+      "candidate_recall": 0.9794303797468354
+    },
+    "Goods": {
+      "P": 332,
+      "T": 315,
+      "C": 279,
+      "precision": 0.8403614457831325,
+      "recall": 0.8857142857142857,
+      "f1": 0.8624420401854714,
+      "false_positives": 35,
+      "missed": 18,
+      "wrong_price": 18,
+      "boundary": 2,
+      "candidate_hits": 313,
+      "candidate_recall": 0.9936507936507937
+    },
+    "Transport": {
+      "P": 690,
+      "T": 745,
+      "C": 584,
+      "precision": 0.8463768115942029,
+      "recall": 0.7838926174496644,
+      "f1": 0.8139372822299652,
+      "false_positives": 56,
+      "missed": 111,
+      "wrong_price": 50,
+      "boundary": 9,
+      "candidate_hits": 734,
+      "candidate_recall": 0.9852348993288591
+    },
+    "Realty": {
+      "P": 192,
+      "T": 157,
+      "C": 132,
+      "precision": 0.6875,
+      "recall": 0.8407643312101911,
+      "f1": 0.7564469914040115,
+      "false_positives": 46,
+      "missed": 11,
+      "wrong_price": 14,
+      "boundary": 4,
+      "candidate_hits": 147,
+      "candidate_recall": 0.9363057324840764
+    },
+    "Services": {
+      "P": 94,
+      "T": 47,
+      "C": 24,
+      "precision": 0.2553191489361702,
+      "recall": 0.5106382978723404,
+      "f1": 0.3404255319148936,
+      "false_positives": 59,
+      "missed": 12,
+      "wrong_price": 11,
+      "boundary": 0,
+      "candidate_hits": 44,
+      "candidate_recall": 0.9361702127659575
+    }
+  },
+  "error_tags": {
+    "seller_only": 0,
+    "false_positive": 196,
+    "words": 24,
+    "missed": 152,
+    "abbreviation": 92,
+    "boundary": 15,
+    "exchange_near_prediction": 2,
+    "absent_candidate": 26,
+    "ambiguous_location": 28,
+    "lower_than_available_gold": 13,
+    "discount_near_prediction": 5,
+    "shipping_near_prediction": 3,
+    "unit_near_prediction": 3
+  }
+}

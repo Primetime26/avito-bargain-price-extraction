@@ -1,0 +1,174 @@
+{
+  "pilot": {
+    "lr": {
+      "common": {
+        "Goods": 0.24,
+        "Transport": 0.24,
+        "Realty": 0.24,
+        "Services": 0.24
+      },
+      "separate": {
+        "Goods": 0.58,
+        "Transport": 0.22,
+        "Realty": 0.38,
+        "Services": 0.24
+      }
+    },
+    "boost": {
+      "common": {
+        "Goods": 0.38,
+        "Transport": 0.38,
+        "Realty": 0.38,
+        "Services": 0.38
+      },
+      "separate": {
+        "Goods": 0.38,
+        "Transport": 0.38,
+        "Realty": 0.38,
+        "Services": 0.38
+      }
+    },
+    "blend": {
+      "common": {
+        "Goods": 0.42,
+        "Transport": 0.42,
+        "Realty": 0.42,
+        "Services": 0.42
+      },
+      "separate": {
+        "Goods": 0.44,
+        "Transport": 0.4,
+        "Realty": 0.42,
+        "Services": 0.42
+      }
+    },
+    "crf": {
+      "common": {
+        "Goods": 0.46,
+        "Transport": 0.46,
+        "Realty": 0.46,
+        "Services": 0.46
+      },
+      "separate": {
+        "Goods": 0.34,
+        "Transport": 0.32,
+        "Realty": 0.3,
+        "Services": 0.46
+      }
+    },
+    "trio": {
+      "common": {
+        "Goods": 0.52,
+        "Transport": 0.52,
+        "Realty": 0.52,
+        "Services": 0.52
+      },
+      "separate": {
+        "Goods": 0.56,
+        "Transport": 0.36,
+        "Realty": 0.3,
+        "Services": 0.52
+      }
+    },
+    "filtered": {
+      "common": {
+        "Goods": 0.52,
+        "Transport": 0.52,
+        "Realty": 0.52,
+        "Services": 0.52
+      },
+      "separate": {
+        "Goods": 0.4,
+        "Transport": 0.36,
+        "Realty": 0.3,
+        "Services": 0.52
+      }
+    }
+  },
+  "full": {
+    "lr": {
+      "common": {
+        "Goods": 0.44,
+        "Transport": 0.44,
+        "Realty": 0.44,
+        "Services": 0.44
+      },
+      "separate": {
+        "Goods": 0.5,
+        "Transport": 0.32,
+        "Realty": 0.36,
+        "Services": 0.1
+      }
+    },
+    "boost": {
+      "common": {
+        "Goods": 0.28,
+        "Transport": 0.28,
+        "Realty": 0.28,
+        "Services": 0.28
+      },
+      "separate": {
+        "Goods": 0.44,
+        "Transport": 0.3,
+        "Realty": 0.46,
+        "Services": 0.26
+      }
+    },
+    "blend": {
+      "common": {
+        "Goods": 0.32,
+        "Transport": 0.32,
+        "Realty": 0.32,
+        "Services": 0.32
+      },
+      "separate": {
+        "Goods": 0.42,
+        "Transport": 0.56,
+        "Realty": 0.44,
+        "Services": 0.24
+      }
+    },
+    "crf": {
+      "common": {
+        "Goods": 0.5,
+        "Transport": 0.5,
+        "Realty": 0.5,
+        "Services": 0.5
+      },
+      "separate": {
+        "Goods": 0.4,
+        "Transport": 0.4,
+        "Realty": 0.28,
+        "Services": 0.5
+      }
+    },
+    "trio": {
+      "common": {
+        "Goods": 0.44,
+        "Transport": 0.44,
+        "Realty": 0.44,
+        "Services": 0.44
+      },
+      "separate": {
+        "Goods": 0.46,
+        "Transport": 0.46,
+        "Realty": 0.42,
+        "Services": 0.44
+      }
+    },
+    "filtered": {
+      "common": {
+        "Goods": 0.44,
+        "Transport": 0.44,
+        "Realty": 0.44,
+        "Services": 0.44
+      },
+      "separate": {
+        "Goods": 0.46,
+        "Transport": 0.46,
+        "Realty": 0.42,
+        "Services": 0.44
+      }
+    }
+  }
+}
