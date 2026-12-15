@@ -1,6 +1,7 @@
-"""Настройка на val и контроль на отложенных группах train."""
+"""Основной запуск обучения V4 и сохранённая процедура V1 (--v1)."""
 
 import csv
+import sys
 from collections import Counter
 
 import joblib
@@ -100,7 +101,7 @@ def subset_report(batch, predictions, excluded):
     )
 
 
-def main():
+def train_v1():
     train, val = load("train"), load("val")
     part, control = split_groups(train)
     train_keys = {r.group() for r in train}
@@ -169,6 +170,18 @@ def main():
         (model, thresholds["full"]["filtered"]["common"]), MODEL_PATH, compress=3
     )
     export(results)
+
+
+def main():
+    if sys.argv[1:] == ["--v1"]:
+        train_v1()
+        return
+
+    # V4 сама разбирает параметры запуска. Локальный импорт исключает цикл
+    # с train_v2, который использует функцию tune из этого модуля.
+    from .train_v4 import main as train_final
+
+    train_final()
 
 
 if __name__ == "__main__":

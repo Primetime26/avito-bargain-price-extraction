@@ -9,6 +9,7 @@ from .preprocessing import NONE, ROOT, load, load_test_csv
 
 ANSWER = ROOT / "outputs" / "answer.csv"
 INDIVIDUAL_ANSWER = ANSWER.with_name("answer_individual.csv")
+FINAL_VERSION = 4
 ARCHIVE_SIZE = 3349
 HEADER = ["chat_id", "target_price"]
 
@@ -24,6 +25,31 @@ def check_ids(chats, expected_size):
 
 def parse_test_args(parser, argv):
     """Общие аргументы команд предсказания и проверки."""
+    parser.epilog = (
+        "Без флага используется V4 и каталог outputs/final/. "
+        "Явные флаги --v1 … --v5 сохраняют прежние пути в outputs/."
+    )
+    version = parser.add_mutually_exclusive_group()
+    version.add_argument(
+        "--v1",
+        dest="version",
+        action="store_const",
+        const=1,
+        help="первая версия, исходный путь outputs/answer.csv",
+    )
+    for number, description in (
+        (2, "вторая версия решения"),
+        (3, "поправка для Services"),
+        (4, "финальная V4 с проверкой лидера"),
+        (5, "восстановление отклонённых цен при согласии двух моделей"),
+    ):
+        version.add_argument(
+            f"--v{number}",
+            dest="version",
+            action="store_const",
+            const=number,
+            help=f"{description}, добавляет _v{number} к имени ответа",
+        )
     parser.add_argument(
         "--input",
         type=Path,
@@ -34,14 +60,21 @@ def parse_test_args(parser, argv):
         "--output",
         type=Path,
         metavar="CSV",
-        help="файл ответов (с --input по умолчанию outputs/answer_individual.csv, "
-        "иначе outputs/answer.csv)",
+        help="явный путь к файлу ответов вместо стандартного пути версии",
     )
     args = parser.parse_args(argv)
     if args.input is None:
-        return load("test"), args.output or ANSWER, ARCHIVE_SIZE
-    rows = load_test_csv(args.input)
-    return rows, args.output or INDIVIDUAL_ANSWER, len(rows)
+        rows, size, default = load("test"), ARCHIVE_SIZE, ANSWER
+    else:
+        rows = load_test_csv(args.input)
+        size, default = len(rows), INDIVIDUAL_ANSWER
+    number = args.version or FINAL_VERSION
+    if args.version is None:
+        # Исторический outputs/answer.csv принадлежит V1 и остаётся нетронутым.
+        default = default.parent / "final" / default.name
+    elif number > 1:
+        default = default.with_stem(f"{default.stem}_v{number}")
+    return rows, args.output or default, size, number
 
 
 def validate(path, chats, expected_size=ARCHIVE_SIZE):
@@ -80,7 +113,7 @@ def main(argv=None):
         description="Проверить ответы по тестовым диалогам."
     )
     try:
-        rows, output, size = parse_test_args(parser, argv)
+        rows, output, size, _ = parse_test_args(parser, argv)
         print(validate(output, rows, expected_size=size))
     except (OSError, ValueError, csv.Error, BadZipFile) as exc:
         parser.error(str(exc))

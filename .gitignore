@@ -1,5 +1,10 @@
 *.csv
 !reports/experiments.csv
+!reports/cv.csv
+!reports/verification.csv
+roles_train*.json
+annotation.html
+sample_index.json
 *.zip
 *.tar*
 *.gz

@@ -1,0 +1,1420 @@
+{
+  "cv": {
+    "v4": {
+      "mean": 0.8495588087133737,
+      "std": 0.012089908222207764,
+      "wins": 0,
+      "delta": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "vertical_intervals": {
+        "Goods": [
+          0.0,
+          0.0
+        ],
+        "Transport": [
+          0.0,
+          0.0
+        ],
+        "Realty": [
+          0.0,
+          0.0
+        ],
+        "Services": [
+          0.0,
+          0.0
+        ]
+      },
+      "pooled": {
+        "P": 6661,
+        "T": 6778,
+        "C": 5980,
+        "precision": 0.8977630986338387,
+        "recall": 0.882266155208026,
+        "f1": 0.8899471686881465,
+        "false_positives": 380,
+        "missed": 497,
+        "wrong_price": 301,
+        "boundary": 97,
+        "Goods": 0.9109892978334638,
+        "Transport": 0.92141287814771,
+        "Realty": 0.8633093525179856,
+        "Services": 0.7028571428571428,
+        "macro": 0.8496421678390755,
+        "vs_v4": {
+          "fixed_fp": 0,
+          "added_fp": 0,
+          "lost_exact_to_none": 0,
+          "recovered_from_none": 0,
+          "lost_exact_to_other": 0,
+          "recovered_from_other": 0
+        },
+        "misses": {
+          "rejected": 324,
+          "alternative": 125,
+          "unavailable": 48
+        },
+        "by_vertical": {
+          "Goods": {
+            "rejected": 71,
+            "alternative": 26,
+            "unavailable": 8
+          },
+          "Transport": {
+            "rejected": 68,
+            "alternative": 35,
+            "unavailable": 14
+          },
+          "Realty": {
+            "rejected": 71,
+            "alternative": 31,
+            "unavailable": 15
+          },
+          "Services": {
+            "rejected": 114,
+            "alternative": 33,
+            "unavailable": 11
+          }
+        },
+        "recovered_leaders": 0,
+        "different": 0
+      },
+      "folds": [
+        {
+          "P": 1326,
+          "T": 1356,
+          "C": 1185,
+          "precision": 0.8936651583710408,
+          "recall": 0.8738938053097345,
+          "f1": 0.883668903803132,
+          "false_positives": 82,
+          "missed": 112,
+          "wrong_price": 59,
+          "boundary": 19,
+          "Goods": 0.9131578947368421,
+          "Transport": 0.9224283305227656,
+          "Realty": 0.832391713747646,
+          "Services": 0.6829268292682927,
+          "macro": 0.8377261920688865
+        },
+        {
+          "P": 1322,
+          "T": 1356,
+          "C": 1190,
+          "precision": 0.9001512859304085,
+          "recall": 0.8775811209439528,
+          "f1": 0.888722927557879,
+          "false_positives": 71,
+          "missed": 105,
+          "wrong_price": 61,
+          "boundary": 23,
+          "Goods": 0.9244791666666666,
+          "Transport": 0.9242553191489362,
+          "Realty": 0.8406909788867563,
+          "Services": 0.6822429906542056,
+          "macro": 0.8429171138391411
+        },
+        {
+          "P": 1339,
+          "T": 1355,
+          "C": 1190,
+          "precision": 0.888722927557879,
+          "recall": 0.8782287822878229,
+          "f1": 0.8834446919079436,
+          "false_positives": 90,
+          "missed": 106,
+          "wrong_price": 59,
+          "boundary": 20,
+          "Goods": 0.8932291666666666,
+          "Transport": 0.9095477386934674,
+          "Realty": 0.8918406072106262,
+          "Services": 0.6731707317073171,
+          "macro": 0.8419470610695193
+        },
+        {
+          "P": 1326,
+          "T": 1356,
+          "C": 1191,
+          "precision": 0.8981900452488688,
+          "recall": 0.8783185840707964,
+          "f1": 0.8881431767337807,
+          "false_positives": 69,
+          "missed": 99,
+          "wrong_price": 66,
+          "boundary": 23,
+          "Goods": 0.9040735873850198,
+          "Transport": 0.9134125636672326,
+          "Realty": 0.8549905838041432,
+          "Services": 0.7735849056603774,
+          "macro": 0.8615154101291932
+        },
+        {
+          "P": 1348,
+          "T": 1355,
+          "C": 1224,
+          "precision": 0.9080118694362018,
+          "recall": 0.9033210332103321,
+          "f1": 0.9056603773584906,
+          "false_positives": 68,
+          "missed": 75,
+          "wrong_price": 56,
+          "boundary": 12,
+          "Goods": 0.9198966408268734,
+          "Transport": 0.9375,
+          "Realty": 0.896421845574388,
+          "Services": 0.7009345794392523,
+          "macro": 0.8636882664601284
+        }
+      ]
+    },
+    "tree": {
+      "mean": 0.8472773303243695,
+      "std": 0.013563524013571701,
+      "wins": 2,
+      "delta": -0.002281478389004299,
+      "interval": [
+        -0.008020135551391463,
+        0.003499639064175092
+      ],
+      "vertical_intervals": {
+        "Goods": [
+          -0.003462346591880308,
+          0.009123974030015901
+        ],
+        "Transport": [
+          -0.0034368202485972553,
+          0.006757380621710793
+        ],
+        "Realty": [
+          -0.006663243710266165,
+          0.010638320540418553
+        ],
+        "Services": [
+          -0.03432169999907575,
+          0.0051243793729819475
+        ]
+      },
+      "pooled": {
+        "P": 6832,
+        "T": 6778,
+        "C": 6059,
+        "precision": 0.8868559718969555,
+        "recall": 0.8939215107701387,
+        "f1": 0.8903747244673035,
+        "false_positives": 451,
+        "missed": 397,
+        "wrong_price": 322,
+        "boundary": 105,
+        "Goods": 0.9137396694214877,
+        "Transport": 0.9229480737018425,
+        "Realty": 0.8650852483320979,
+        "Services": 0.6878504672897197,
+        "macro": 0.847405864686287,
+        "vs_v4": {
+          "fixed_fp": 30,
+          "added_fp": 101,
+          "lost_exact_to_none": 52,
+          "recovered_from_none": 109,
+          "lost_exact_to_other": 28,
+          "recovered_from_other": 50
+        },
+        "recovered_leaders": 90,
+        "different": 442
+      },
+      "folds": [
+        {
+          "P": 1360,
+          "T": 1356,
+          "C": 1204,
+          "precision": 0.8852941176470588,
+          "recall": 0.887905604719764,
+          "f1": 0.8865979381443299,
+          "false_positives": 97,
+          "missed": 93,
+          "wrong_price": 59,
+          "boundary": 19,
+          "Goods": 0.9234760051880675,
+          "Transport": 0.9271966527196652,
+          "Realty": 0.8382352941176471,
+          "Services": 0.6407766990291263,
+          "macro": 0.8324211627636265
+        },
+        {
+          "P": 1368,
+          "T": 1356,
+          "C": 1208,
+          "precision": 0.8830409356725146,
+          "recall": 0.8908554572271387,
+          "f1": 0.8869309838472834,
+          "false_positives": 94,
+          "missed": 82,
+          "wrong_price": 66,
+          "boundary": 27,
+          "Goods": 0.9242618741976893,
+          "Transport": 0.928390901432182,
+          "Realty": 0.8391866913123844,
+          "Services": 0.6451612903225806,
+          "macro": 0.8342501893162091
+        },
+        {
+          "P": 1371,
+          "T": 1355,
+          "C": 1213,
+          "precision": 0.8847556528081693,
+          "recall": 0.8952029520295203,
+          "f1": 0.8899486426999267,
+          "false_positives": 97,
+          "missed": 81,
+          "wrong_price": 61,
+          "boundary": 22,
+          "Goods": 0.8994845360824743,
+          "Transport": 0.9177057356608479,
+          "Realty": 0.8938547486033519,
+          "Services": 0.6857142857142857,
+          "macro": 0.84918982651524
+        },
+        {
+          "P": 1359,
+          "T": 1356,
+          "C": 1207,
+          "precision": 0.8881530537159676,
+          "recall": 0.890117994100295,
+          "f1": 0.889134438305709,
+          "false_positives": 80,
+          "missed": 77,
+          "wrong_price": 72,
+          "boundary": 25,
+          "Goods": 0.9128738621586476,
+          "Transport": 0.9115417017691659,
+          "Realty": 0.8555555555555555,
+          "Services": 0.7671232876712328,
+          "macro": 0.8617736017886505
+        },
+        {
+          "P": 1374,
+          "T": 1355,
+          "C": 1227,
+          "precision": 0.8930131004366813,
+          "recall": 0.9055350553505535,
+          "f1": 0.8992304873580066,
+          "false_positives": 83,
+          "missed": 64,
+          "wrong_price": 64,
+          "boundary": 12,
+          "Goods": 0.9086229086229086,
+          "Transport": 0.9298831385642737,
+          "Realty": 0.8992537313432836,
+          "Services": 0.6972477064220184,
+          "macro": 0.858751871238121
+        }
+      ]
+    },
+    "linear": {
+      "mean": 0.8563054461922969,
+      "std": 0.017169059635082064,
+      "wins": 5,
+      "delta": 0.006746637478923167,
+      "interval": [
+        -0.00042999525004741156,
+        0.013340633884515908
+      ],
+      "vertical_intervals": {
+        "Goods": [
+          -0.006952116043742706,
+          0.007733427074642115
+        ],
+        "Transport": [
+          -0.001260579689392835,
+          0.010528171015550727
+        ],
+        "Realty": [
+          -0.0032115607270600307,
+          0.01790542607416104
+        ],
+        "Services": [
+          -0.009910733426356845,
+          0.036689286049367414
+        ]
+      },
+      "pooled": {
+        "P": 6810,
+        "T": 6778,
+        "C": 6074,
+        "precision": 0.8919236417033773,
+        "recall": 0.8961345529654765,
+        "f1": 0.894024138946129,
+        "false_positives": 405,
+        "missed": 373,
+        "wrong_price": 331,
+        "boundary": 105,
+        "Goods": 0.9113007499353504,
+        "Transport": 0.9260255548083389,
+        "Realty": 0.8707991038088125,
+        "Services": 0.7159817351598173,
+        "macro": 0.8560267859280798,
+        "vs_v4": {
+          "fixed_fp": 78,
+          "added_fp": 103,
+          "lost_exact_to_none": 67,
+          "recovered_from_none": 152,
+          "lost_exact_to_other": 50,
+          "recovered_from_other": 59
+        },
+        "recovered_leaders": 113,
+        "different": 589
+      },
+      "folds": [
+        {
+          "P": 1360,
+          "T": 1356,
+          "C": 1205,
+          "precision": 0.8860294117647058,
+          "recall": 0.8886430678466076,
+          "f1": 0.8873343151693667,
+          "false_positives": 86,
+          "missed": 82,
+          "wrong_price": 69,
+          "boundary": 23,
+          "Goods": 0.9156939040207522,
+          "Transport": 0.9270746018440905,
+          "Realty": 0.8480300187617261,
+          "Services": 0.6666666666666666,
+          "macro": 0.8393662978233088
+        },
+        {
+          "P": 1382,
+          "T": 1356,
+          "C": 1221,
+          "precision": 0.8835021707670043,
+          "recall": 0.9004424778761062,
+          "f1": 0.8918918918918919,
+          "false_positives": 96,
+          "missed": 70,
+          "wrong_price": 65,
+          "boundary": 28,
+          "Goods": 0.9341935483870968,
+          "Transport": 0.9267059814658803,
+          "Realty": 0.8498168498168498,
+          "Services": 0.6695652173913044,
+          "macro": 0.8450703992652828
+        },
+        {
+          "P": 1371,
+          "T": 1355,
+          "C": 1205,
+          "precision": 0.8789204959883297,
+          "recall": 0.8892988929889298,
+          "f1": 0.8840792369772561,
+          "false_positives": 83,
+          "missed": 67,
+          "wrong_price": 83,
+          "boundary": 22,
+          "Goods": 0.8860103626943006,
+          "Transport": 0.9074228523769808,
+          "Realty": 0.8996282527881041,
+          "Services": 0.7096774193548387,
+          "macro": 0.850684721803556
+        },
+        {
+          "P": 1328,
+          "T": 1356,
+          "C": 1214,
+          "precision": 0.9141566265060241,
+          "recall": 0.8952802359882006,
+          "f1": 0.9046199701937406,
+          "false_positives": 62,
+          "missed": 90,
+          "wrong_price": 52,
+          "boundary": 21,
+          "Goods": 0.9174311926605505,
+          "Transport": 0.9335604770017035,
+          "Realty": 0.8555347091932458,
+          "Services": 0.822429906542056,
+          "macro": 0.882239071349389
+        },
+        {
+          "P": 1369,
+          "T": 1355,
+          "C": 1229,
+          "precision": 0.8977355734112491,
+          "recall": 0.9070110701107011,
+          "f1": 0.9023494860499266,
+          "false_positives": 78,
+          "missed": 64,
+          "wrong_price": 62,
+          "boundary": 11,
+          "Goods": 0.9033078880407125,
+          "Transport": 0.9355648535564853,
+          "Realty": 0.9015151515151515,
+          "Services": 0.7162790697674418,
+          "macro": 0.8641667407199478
+        }
+      ]
+    },
+    "joint": {
+      "mean": 0.8542939929443538,
+      "std": 0.01470123945042875,
+      "wins": 3,
+      "delta": 0.004735184230980072,
+      "interval": [
+        -0.0009171408468826927,
+        0.010402153266436074
+      ],
+      "vertical_intervals": {
+        "Goods": [
+          -0.000500048571059594,
+          0.012519355887225673
+        ],
+        "Transport": [
+          -0.0017702848041683732,
+          0.00904734361047491
+        ],
+        "Realty": [
+          -0.00024162660655073213,
+          0.01787405156316422
+        ],
+        "Services": [
+          -0.017935285821518036,
+          0.019723934439896156
+        ]
+      },
+      "pooled": {
+        "P": 6811,
+        "T": 6778,
+        "C": 6079,
+        "precision": 0.8925267948906181,
+        "recall": 0.8968722336972559,
+        "f1": 0.8946942379866069,
+        "false_positives": 407,
+        "missed": 374,
+        "wrong_price": 325,
+        "boundary": 106,
+        "Goods": 0.9169899146625291,
+        "Transport": 0.9251426653239342,
+        "Realty": 0.8719285182427401,
+        "Services": 0.7031539888682746,
+        "macro": 0.8543037717743696,
+        "vs_v4": {
+          "fixed_fp": 48,
+          "added_fp": 75,
+          "lost_exact_to_none": 42,
+          "recovered_from_none": 127,
+          "lost_exact_to_other": 34,
+          "recovered_from_other": 48
+        },
+        "recovered_leaders": 100,
+        "different": 441
+      },
+      "folds": [
+        {
+          "P": 1360,
+          "T": 1356,
+          "C": 1204,
+          "precision": 0.8852941176470588,
+          "recall": 0.887905604719764,
+          "f1": 0.8865979381443299,
+          "false_positives": 86,
+          "missed": 82,
+          "wrong_price": 70,
+          "boundary": 23,
+          "Goods": 0.9224806201550387,
+          "Transport": 0.9195979899497487,
+          "Realty": 0.8513011152416357,
+          "Services": 0.6571428571428571,
+          "macro": 0.83763064562232
+        },
+        {
+          "P": 1373,
+          "T": 1356,
+          "C": 1217,
+          "precision": 0.8863801893663511,
+          "recall": 0.8974926253687315,
+          "f1": 0.891901795529498,
+          "false_positives": 89,
+          "missed": 72,
+          "wrong_price": 67,
+          "boundary": 29,
+          "Goods": 0.9343629343629344,
+          "Transport": 0.928390901432182,
+          "Realty": 0.8455882352941176,
+          "Services": 0.6606334841628959,
+          "macro": 0.8422438888130325
+        },
+        {
+          "P": 1366,
+          "T": 1355,
+          "C": 1209,
+          "precision": 0.8850658857979502,
+          "recall": 0.8922509225092251,
+          "f1": 0.8886438809261301,
+          "false_positives": 88,
+          "missed": 77,
+          "wrong_price": 69,
+          "boundary": 20,
+          "Goods": 0.8935064935064935,
+          "Transport": 0.9109075770191507,
+          "Realty": 0.9033457249070632,
+          "Services": 0.7075471698113207,
+          "macro": 0.853826741311007
+        },
+        {
+          "P": 1341,
+          "T": 1356,
+          "C": 1215,
+          "precision": 0.9060402684563759,
+          "recall": 0.8960176991150443,
+          "f1": 0.9010011123470523,
+          "false_positives": 65,
+          "missed": 80,
+          "wrong_price": 61,
+          "boundary": 23,
+          "Goods": 0.9176470588235294,
+          "Transport": 0.9297205757832345,
+          "Realty": 0.8651685393258427,
+          "Services": 0.7741935483870968,
+          "macro": 0.8716824305799258
+        },
+        {
+          "P": 1371,
+          "T": 1355,
+          "C": 1234,
+          "precision": 0.900072939460248,
+          "recall": 0.9107011070110701,
+          "f1": 0.9053558327219369,
+          "false_positives": 79,
+          "missed": 63,
+          "wrong_price": 58,
+          "boundary": 11,
+          "Goods": 0.9167733674775929,
+          "Transport": 0.9372384937238494,
+          "Realty": 0.8947368421052632,
+          "Services": 0.7155963302752294,
+          "macro": 0.8660862583954837
+        }
+      ]
+    },
+    "recover": {
+      "mean": 0.8527670380024931,
+      "std": 0.014400203642107855,
+      "wins": 4,
+      "delta": 0.0032082292891193907,
+      "interval": [
+        0.0007697056153519407,
+        0.005793860367784314
+      ],
+      "vertical_intervals": {
+        "Goods": [
+          -0.0011559523289737222,
+          0.003759904102335948
+        ],
+        "Transport": [
+          -0.0010560574443087473,
+          0.0019497030371224285
+        ],
+        "Realty": [
+          -0.0003585298135881154,
+          0.0077967024262530936
+        ],
+        "Services": [
+          -0.0009099770261931897,
+          0.016609348236113694
+        ]
+      },
+      "pooled": {
+        "P": 6753,
+        "T": 6778,
+        "C": 6032,
+        "precision": 0.8932326373463646,
+        "recall": 0.8899380348185305,
+        "f1": 0.8915822925134875,
+        "false_positives": 407,
+        "missed": 432,
+        "wrong_price": 314,
+        "boundary": 101,
+        "Goods": 0.9122989102231448,
+        "Transport": 0.9218592118558437,
+        "Realty": 0.8669913825402773,
+        "Services": 0.7102803738317757,
+        "macro": 0.8528574696127604,
+        "vs_v4": {
+          "fixed_fp": 0,
+          "added_fp": 27,
+          "lost_exact_to_none": 0,
+          "recovered_from_none": 52,
+          "lost_exact_to_other": 0,
+          "recovered_from_other": 0
+        },
+        "recovered_leaders": 52,
+        "different": 92
+      },
+      "folds": [
+        {
+          "P": 1340,
+          "T": 1356,
+          "C": 1192,
+          "precision": 0.8895522388059701,
+          "recall": 0.8790560471976401,
+          "f1": 0.884272997032641,
+          "false_positives": 86,
+          "missed": 102,
+          "wrong_price": 62,
+          "boundary": 20,
+          "Goods": 0.9109947643979057,
+          "Transport": 0.9233361415332771,
+          "Realty": 0.8395522388059702,
+          "Services": 0.6794258373205742,
+          "macro": 0.8383272455144318
+        },
+        {
+          "P": 1350,
+          "T": 1356,
+          "C": 1202,
+          "precision": 0.8903703703703704,
+          "recall": 0.8864306784660767,
+          "f1": 0.8883961566888396,
+          "false_positives": 81,
+          "missed": 87,
+          "wrong_price": 67,
+          "boundary": 26,
+          "Goods": 0.9264516129032258,
+          "Transport": 0.9246401354784082,
+          "Realty": 0.8405253283302064,
+          "Services": 0.6728110599078341,
+          "macro": 0.8411070341549186
+        },
+        {
+          "P": 1363,
+          "T": 1355,
+          "C": 1206,
+          "precision": 0.8848129126925899,
+          "recall": 0.8900369003690037,
+          "f1": 0.8874172185430463,
+          "false_positives": 96,
+          "missed": 88,
+          "wrong_price": 61,
+          "boundary": 20,
+          "Goods": 0.8978007761966365,
+          "Transport": 0.9101497504159733,
+          "Realty": 0.898876404494382,
+          "Services": 0.6889952153110048,
+          "macro": 0.8489555366044992
+        },
+        {
+          "P": 1339,
+          "T": 1356,
+          "C": 1203,
+          "precision": 0.8984316654219567,
+          "recall": 0.8871681415929203,
+          "f1": 0.8927643784786642,
+          "false_positives": 69,
+          "missed": 86,
+          "wrong_price": 67,
+          "boundary": 23,
+          "Goods": 0.9098039215686274,
+          "Transport": 0.9135593220338983,
+          "Realty": 0.8592870544090057,
+          "Services": 0.8018433179723502,
+          "macro": 0.8711234039959704
+        },
+        {
+          "P": 1361,
+          "T": 1355,
+          "C": 1229,
+          "precision": 0.9030124908155768,
+          "recall": 0.9070110701107011,
+          "f1": 0.9050073637702504,
+          "false_positives": 75,
+          "missed": 69,
+          "wrong_price": 57,
+          "boundary": 12,
+          "Goods": 0.9163449163449163,
+          "Transport": 0.9377104377104377,
+          "Realty": 0.8968105065666041,
+          "Services": 0.7064220183486238,
+          "macro": 0.8643219697426455
+        }
+      ]
+    },
+    "blend": {
+      "mean": 0.8531353053082201,
+      "std": 0.013498797833205095,
+      "wins": 3,
+      "delta": 0.003576496594846379,
+      "interval": [
+        -0.0009933345644548737,
+        0.007831122622253201
+      ],
+      "vertical_intervals": {
+        "Goods": [
+          -0.002936678776459689,
+          0.006844455452383954
+        ],
+        "Transport": [
+          -0.0018556707383208914,
+          0.00727142368141427
+        ],
+        "Realty": [
+          -2.1592692550761997e-05,
+          0.014122407488495076
+        ],
+        "Services": [
+          -0.012685995620871795,
+          0.01678036278169806
+        ]
+      },
+      "pooled": {
+        "P": 6805,
+        "T": 6778,
+        "C": 6064,
+        "precision": 0.8911094783247612,
+        "recall": 0.894659191501918,
+        "f1": 0.8928808068909666,
+        "false_positives": 413,
+        "missed": 386,
+        "wrong_price": 328,
+        "boundary": 105,
+        "Goods": 0.9129984464008286,
+        "Transport": 0.9241356159785162,
+        "Realty": 0.8702460850111857,
+        "Services": 0.7049028677150786,
+        "macro": 0.8530707537764023,
+        "vs_v4": {
+          "fixed_fp": 18,
+          "added_fp": 51,
+          "lost_exact_to_none": 19,
+          "recovered_from_none": 96,
+          "lost_exact_to_other": 22,
+          "recovered_from_other": 29
+        },
+        "recovered_leaders": 63,
+        "different": 281
+      },
+      "folds": [
+        {
+          "P": 1353,
+          "T": 1356,
+          "C": 1199,
+          "precision": 0.8861788617886179,
+          "recall": 0.8842182890855457,
+          "f1": 0.8851974898486527,
+          "false_positives": 86,
+          "missed": 89,
+          "wrong_price": 68,
+          "boundary": 22,
+          "Goods": 0.9140625,
+          "Transport": 0.9228187919463087,
+          "Realty": 0.8438661710037175,
+          "Services": 0.6729857819905213,
+          "macro": 0.8384333112351369
+        },
+        {
+          "P": 1367,
+          "T": 1356,
+          "C": 1213,
+          "precision": 0.8873445501097293,
+          "recall": 0.894542772861357,
+          "f1": 0.8909291222915902,
+          "false_positives": 86,
+          "missed": 75,
+          "wrong_price": 68,
+          "boundary": 26,
+          "Goods": 0.9329896907216495,
+          "Transport": 0.9290540540540541,
+          "Realty": 0.8407407407407408,
+          "Services": 0.6636771300448431,
+          "macro": 0.8416154038903219
+        },
+        {
+          "P": 1374,
+          "T": 1355,
+          "C": 1212,
+          "precision": 0.8820960698689956,
+          "recall": 0.8944649446494465,
+          "f1": 0.8882374496152436,
+          "false_positives": 95,
+          "missed": 76,
+          "wrong_price": 67,
+          "boundary": 22,
+          "Goods": 0.896640826873385,
+          "Transport": 0.9104477611940298,
+          "Realty": 0.897196261682243,
+          "Services": 0.7102803738317757,
+          "macro": 0.8536413058953584
+        },
+        {
+          "P": 1344,
+          "T": 1356,
+          "C": 1212,
+          "precision": 0.9017857142857143,
+          "recall": 0.8938053097345132,
+          "f1": 0.8977777777777778,
+          "false_positives": 69,
+          "missed": 81,
+          "wrong_price": 63,
+          "boundary": 23,
+          "Goods": 0.9098039215686274,
+          "Transport": 0.9230769230769231,
+          "Realty": 0.8731343283582089,
+          "Services": 0.7777777777777778,
+          "macro": 0.8709482376953843
+        },
+        {
+          "P": 1367,
+          "T": 1355,
+          "C": 1228,
+          "precision": 0.8983174835405998,
+          "recall": 0.9062730627306274,
+          "f1": 0.9022777369581191,
+          "false_positives": 77,
+          "missed": 65,
+          "wrong_price": 62,
+          "boundary": 12,
+          "Goods": 0.9114249037227214,
+          "Transport": 0.9354568315171836,
+          "Realty": 0.8968105065666041,
+          "Services": 0.7004608294930875,
+          "macro": 0.8610382678248991
+        }
+      ]
+    }
+  },
+  "selected": "recover",
+  "val": {
+    "v4": {
+      "P": 1259,
+      "T": 1264,
+      "C": 1167,
+      "precision": 0.9269261318506752,
+      "recall": 0.9232594936708861,
+      "f1": 0.925089179548157,
+      "false_positives": 52,
+      "missed": 57,
+      "wrong_price": 40,
+      "boundary": 14,
+      "Goods": 0.9493670886075949,
+      "Transport": 0.9396782841823056,
+      "Realty": 0.8745980707395499,
+      "Services": 0.6818181818181818,
+      "macro": 0.8613654063369081,
+      "vs_v4": {
+        "fixed_fp": 0,
+        "added_fp": 0,
+        "lost_exact_to_none": 0,
+        "recovered_from_none": 0,
+        "lost_exact_to_other": 0,
+        "recovered_from_other": 0
+      },
+      "misses": {
+        "rejected": 31,
+        "alternative": 19,
+        "unavailable": 7
+      },
+      "by_vertical": {
+        "Goods": {
+          "rejected": 3,
+          "alternative": 4,
+          "unavailable": 1
+        },
+        "Transport": {
+          "rejected": 11,
+          "alternative": 10,
+          "unavailable": 2
+        },
+        "Realty": {
+          "rejected": 7,
+          "alternative": 4,
+          "unavailable": 3
+        },
+        "Services": {
+          "rejected": 10,
+          "alternative": 1,
+          "unavailable": 1
+        }
+      },
+      "recovered_leaders": 0,
+      "different": 0,
+      "unique_macro": 0.861345164150392,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "tree": {
+      "P": 1279,
+      "T": 1264,
+      "C": 1170,
+      "precision": 0.9147771696637998,
+      "recall": 0.9256329113924051,
+      "f1": 0.9201730239874164,
+      "false_positives": 59,
+      "missed": 44,
+      "wrong_price": 50,
+      "boundary": 17,
+      "Goods": 0.9419152276295133,
+      "Transport": 0.9373333333333334,
+      "Realty": 0.8589341692789969,
+      "Services": 0.6896551724137931,
+      "macro": 0.8569594756639092,
+      "vs_v4": {
+        "fixed_fp": 2,
+        "added_fp": 9,
+        "lost_exact_to_none": 7,
+        "recovered_from_none": 13,
+        "lost_exact_to_other": 5,
+        "recovered_from_other": 2
+      },
+      "recovered_leaders": 8,
+      "different": 47,
+      "unique_macro": 0.856938558885983,
+      "interval": [
+        -0.01840934869406528,
+        0.00943402024308196
+      ]
+    },
+    "linear": {
+      "P": 1274,
+      "T": 1264,
+      "C": 1167,
+      "precision": 0.9160125588697017,
+      "recall": 0.9232594936708861,
+      "f1": 0.9196217494089834,
+      "false_positives": 56,
+      "missed": 46,
+      "wrong_price": 51,
+      "boundary": 17,
+      "Goods": 0.9448818897637795,
+      "Transport": 0.9345794392523364,
+      "Realty": 0.877742946708464,
+      "Services": 0.627906976744186,
+      "macro": 0.8462778131171915,
+      "vs_v4": {
+        "fixed_fp": 5,
+        "added_fp": 9,
+        "lost_exact_to_none": 11,
+        "recovered_from_none": 13,
+        "lost_exact_to_other": 11,
+        "recovered_from_other": 9
+      },
+      "recovered_leaders": 7,
+      "different": 67,
+      "unique_macro": 0.8462559479565138,
+      "interval": [
+        -0.04046188542776829,
+        0.008802224093660075
+      ]
+    },
+    "joint": {
+      "P": 1282,
+      "T": 1264,
+      "C": 1175,
+      "precision": 0.9165366614664586,
+      "recall": 0.9295886075949367,
+      "f1": 0.9230164964650432,
+      "false_positives": 58,
+      "missed": 40,
+      "wrong_price": 49,
+      "boundary": 17,
+      "Goods": 0.949685534591195,
+      "Transport": 0.93812375249501,
+      "Realty": 0.877742946708464,
+      "Services": 0.6363636363636364,
+      "macro": 0.8504789675395763,
+      "vs_v4": {
+        "fixed_fp": 1,
+        "added_fp": 7,
+        "lost_exact_to_none": 4,
+        "recovered_from_none": 13,
+        "lost_exact_to_other": 8,
+        "recovered_from_other": 7
+      },
+      "recovered_leaders": 7,
+      "different": 48,
+      "unique_macro": 0.8504583558648577,
+      "interval": [
+        -0.028292226651761378,
+        0.0027945817442462085
+      ]
+    },
+    "recover": {
+      "P": 1265,
+      "T": 1264,
+      "C": 1170,
+      "precision": 0.924901185770751,
+      "recall": 0.9256329113924051,
+      "f1": 0.9252669039145908,
+      "false_positives": 54,
+      "missed": 53,
+      "wrong_price": 41,
+      "boundary": 14,
+      "Goods": 0.9478672985781991,
+      "Transport": 0.9410977242302544,
+      "Realty": 0.8726114649681529,
+      "Services": 0.6818181818181818,
+      "macro": 0.860848667398697,
+      "vs_v4": {
+        "fixed_fp": 0,
+        "added_fp": 2,
+        "lost_exact_to_none": 0,
+        "recovered_from_none": 3,
+        "lost_exact_to_other": 0,
+        "recovered_from_other": 0
+      },
+      "recovered_leaders": 3,
+      "different": 6,
+      "unique_macro": 0.8608289280301414,
+      "interval": [
+        -0.0033420529916594107,
+        0.0021783266268160305
+      ]
+    },
+    "blend": {
+      "P": 1273,
+      "T": 1264,
+      "C": 1169,
+      "precision": 0.9183032207384132,
+      "recall": 0.9248417721518988,
+      "f1": 0.9215608986992511,
+      "false_positives": 55,
+      "missed": 46,
+      "wrong_price": 49,
+      "boundary": 18,
+      "Goods": 0.9480314960629921,
+      "Transport": 0.9366244162775184,
+      "Realty": 0.8670886075949367,
+      "Services": 0.6666666666666666,
+      "macro": 0.8546027966505284,
+      "vs_v4": {
+        "fixed_fp": 0,
+        "added_fp": 3,
+        "lost_exact_to_none": 4,
+        "recovered_from_none": 7,
+        "lost_exact_to_other": 4,
+        "recovered_from_other": 3
+      },
+      "recovered_leaders": 1,
+      "different": 29,
+      "unique_macro": 0.854581629120895,
+      "interval": [
+        -0.01692277781653608,
+        0.000605092610480984
+      ]
+    }
+  },
+  "val_unique_size": 3617,
+  "oof_recovery": {
+    "Goods": {
+      "v4": {
+        "P": 1910,
+        "T": 1921,
+        "C": 1745,
+        "precision": 0.9136125654450262,
+        "recall": 0.9083810515356585,
+        "f1": 0.9109892978334638,
+        "false_positives": 94,
+        "missed": 105,
+        "wrong_price": 71,
+        "boundary": 20
+      },
+      "recover": {
+        "P": 1933,
+        "T": 1921,
+        "C": 1758,
+        "precision": 0.9094671495085359,
+        "recall": 0.9151483602290473,
+        "f1": 0.9122989102231448,
+        "false_positives": 102,
+        "missed": 90,
+        "wrong_price": 73,
+        "boundary": 21
+      },
+      "corrected_misses": {
+        "tree_only": 15,
+        "linear_only": 17,
+        "both": 20
+      }
+    },
+    "Transport": {
+      "v4": {
+        "P": 2959,
+        "T": 2958,
+        "C": 2726,
+        "precision": 0.9212571814802298,
+        "recall": 0.9215686274509803,
+        "f1": 0.92141287814771,
+        "false_positives": 118,
+        "missed": 117,
+        "wrong_price": 115,
+        "boundary": 30
+      },
+      "recover": {
+        "P": 2980,
+        "T": 2958,
+        "C": 2737,
+        "precision": 0.9184563758389261,
+        "recall": 0.9252873563218391,
+        "f1": 0.9218592118558437,
+        "false_positives": 123,
+        "missed": 101,
+        "wrong_price": 120,
+        "boundary": 30
+      },
+      "corrected_misses": {
+        "tree_only": 11,
+        "linear_only": 24,
+        "both": 14
+      }
+    },
+    "Realty": {
+      "v4": {
+        "P": 1302,
+        "T": 1339,
+        "C": 1140,
+        "precision": 0.8755760368663594,
+        "recall": 0.8513816280806572,
+        "f1": 0.8633093525179856,
+        "false_positives": 80,
+        "missed": 117,
+        "wrong_price": 82,
+        "boundary": 41
+      },
+      "recover": {
+        "P": 1330,
+        "T": 1339,
+        "C": 1157,
+        "precision": 0.8699248120300752,
+        "recall": 0.8640776699029126,
+        "f1": 0.8669913825402773,
+        "false_positives": 88,
+        "missed": 97,
+        "wrong_price": 85,
+        "boundary": 43
+      },
+      "corrected_misses": {
+        "tree_only": 9,
+        "linear_only": 21,
+        "both": 18
+      }
+    },
+    "Services": {
+      "v4": {
+        "P": 490,
+        "T": 560,
+        "C": 369,
+        "precision": 0.753061224489796,
+        "recall": 0.6589285714285714,
+        "f1": 0.7028571428571428,
+        "false_positives": 88,
+        "missed": 158,
+        "wrong_price": 33,
+        "boundary": 6
+      },
+      "recover": {
+        "P": 510,
+        "T": 560,
+        "C": 380,
+        "precision": 0.7450980392156863,
+        "recall": 0.6785714285714286,
+        "f1": 0.7102803738317757,
+        "false_positives": 94,
+        "missed": 144,
+        "wrong_price": 36,
+        "boundary": 7
+      },
+      "corrected_misses": {
+        "tree_only": 9,
+        "linear_only": 25,
+        "both": 13
+      }
+    },
+    "all": {
+      "v4": {
+        "P": 6661,
+        "T": 6778,
+        "C": 5980,
+        "precision": 0.8977630986338387,
+        "recall": 0.882266155208026,
+        "f1": 0.8899471686881465,
+        "false_positives": 380,
+        "missed": 497,
+        "wrong_price": 301,
+        "boundary": 97
+      },
+      "recover": {
+        "P": 6753,
+        "T": 6778,
+        "C": 6032,
+        "precision": 0.8932326373463646,
+        "recall": 0.8899380348185305,
+        "f1": 0.8915822925134875,
+        "false_positives": 407,
+        "missed": 432,
+        "wrong_price": 314,
+        "boundary": 101
+      },
+      "corrected_misses": {
+        "tree_only": 44,
+        "linear_only": 87,
+        "both": 65
+      }
+    }
+  },
+  "val_recovery": {
+    "Goods": {
+      "v4": {
+        "P": 317,
+        "T": 315,
+        "C": 300,
+        "precision": 0.9463722397476341,
+        "recall": 0.9523809523809523,
+        "f1": 0.9493670886075949,
+        "false_positives": 10,
+        "missed": 8,
+        "wrong_price": 7,
+        "boundary": 1
+      },
+      "recover": {
+        "P": 318,
+        "T": 315,
+        "C": 300,
+        "precision": 0.9433962264150944,
+        "recall": 0.9523809523809523,
+        "f1": 0.9478672985781991,
+        "false_positives": 10,
+        "missed": 7,
+        "wrong_price": 8,
+        "boundary": 1
+      },
+      "corrected_misses": {
+        "tree_only": 0,
+        "linear_only": 2,
+        "both": 1
+      }
+    },
+    "Transport": {
+      "v4": {
+        "P": 747,
+        "T": 745,
+        "C": 701,
+        "precision": 0.9384203480589023,
+        "recall": 0.9409395973154362,
+        "f1": 0.9396782841823056,
+        "false_positives": 25,
+        "missed": 23,
+        "wrong_price": 21,
+        "boundary": 9
+      },
+      "recover": {
+        "P": 749,
+        "T": 745,
+        "C": 703,
+        "precision": 0.9385847797062751,
+        "recall": 0.9436241610738255,
+        "f1": 0.9410977242302544,
+        "false_positives": 25,
+        "missed": 21,
+        "wrong_price": 21,
+        "boundary": 9
+      },
+      "corrected_misses": {
+        "tree_only": 4,
+        "linear_only": 3,
+        "both": 5
+      }
+    },
+    "Realty": {
+      "v4": {
+        "P": 154,
+        "T": 157,
+        "C": 136,
+        "precision": 0.8831168831168831,
+        "recall": 0.8662420382165605,
+        "f1": 0.8745980707395499,
+        "false_positives": 11,
+        "missed": 14,
+        "wrong_price": 7,
+        "boundary": 3
+      },
+      "recover": {
+        "P": 157,
+        "T": 157,
+        "C": 137,
+        "precision": 0.8726114649681529,
+        "recall": 0.8726114649681529,
+        "f1": 0.8726114649681529,
+        "false_positives": 13,
+        "missed": 13,
+        "wrong_price": 7,
+        "boundary": 3
+      },
+      "corrected_misses": {
+        "tree_only": 0,
+        "linear_only": 0,
+        "both": 2
+      }
+    },
+    "Services": {
+      "v4": {
+        "P": 41,
+        "T": 47,
+        "C": 30,
+        "precision": 0.7317073170731707,
+        "recall": 0.6382978723404256,
+        "f1": 0.6818181818181818,
+        "false_positives": 6,
+        "missed": 12,
+        "wrong_price": 5,
+        "boundary": 1
+      },
+      "recover": {
+        "P": 41,
+        "T": 47,
+        "C": 30,
+        "precision": 0.7317073170731707,
+        "recall": 0.6382978723404256,
+        "f1": 0.6818181818181818,
+        "false_positives": 6,
+        "missed": 12,
+        "wrong_price": 5,
+        "boundary": 1
+      },
+      "corrected_misses": {
+        "tree_only": 1,
+        "linear_only": 0,
+        "both": 0
+      }
+    },
+    "all": {
+      "v4": {
+        "P": 1259,
+        "T": 1264,
+        "C": 1167,
+        "precision": 0.9269261318506752,
+        "recall": 0.9232594936708861,
+        "f1": 0.925089179548157,
+        "false_positives": 52,
+        "missed": 57,
+        "wrong_price": 40,
+        "boundary": 14
+      },
+      "recover": {
+        "P": 1265,
+        "T": 1264,
+        "C": 1170,
+        "precision": 0.924901185770751,
+        "recall": 0.9256329113924051,
+        "f1": 0.9252669039145908,
+        "false_positives": 54,
+        "missed": 53,
+        "wrong_price": 41,
+        "boundary": 14
+      },
+      "corrected_misses": {
+        "tree_only": 5,
+        "linear_only": 5,
+        "both": 8
+      }
+    }
+  }
+}

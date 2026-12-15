@@ -1,0 +1,1659 @@
+{
+  "split": {
+    "development": 15899,
+    "control": 3977,
+    "val": 3621
+  },
+  "thresholds": {
+    "rank": {
+      "common": {
+        "Goods": 0.32,
+        "Transport": 0.32,
+        "Realty": 0.32,
+        "Services": 0.32
+      },
+      "separate": {
+        "Goods": 0.38,
+        "Transport": 0.52,
+        "Realty": 0.46,
+        "Services": 0.26
+      }
+    },
+    "context": {
+      "common": {
+        "Goods": 0.36,
+        "Transport": 0.36,
+        "Realty": 0.36,
+        "Services": 0.36
+      },
+      "separate": {
+        "Goods": 0.4,
+        "Transport": 0.58,
+        "Realty": 0.46,
+        "Services": 0.28
+      }
+    },
+    "specialized": {
+      "common": {
+        "Goods": 0.32,
+        "Transport": 0.32,
+        "Realty": 0.32,
+        "Services": 0.32
+      },
+      "separate": {
+        "Goods": 0.4,
+        "Transport": 0.58,
+        "Realty": 0.46,
+        "Services": 0.32
+      }
+    },
+    "v2": {
+      "common": {
+        "Goods": 0.32,
+        "Transport": 0.32,
+        "Realty": 0.32,
+        "Services": 0.32
+      },
+      "separate": {
+        "Goods": 0.4,
+        "Transport": 0.58,
+        "Realty": 0.46,
+        "Services": 0.32
+      }
+    }
+  },
+  "oof": {
+    "v1": {
+      "Goods": 0.8930899608865711,
+      "Transport": 0.9002557544757033,
+      "Realty": 0.8567307692307692,
+      "Services": 0.6265664160401002,
+      "macro": 0.819160725158286
+    },
+    "crf_only_0.7": {
+      "Goods": 0.8938110749185668,
+      "Transport": 0.9016602809706258,
+      "Realty": 0.8602870813397129,
+      "Services": 0.6257822277847309,
+      "macro": 0.8203851662534091
+    },
+    "crf_only_1.0": {
+      "Goods": 0.8938802083333334,
+      "Transport": 0.9,
+      "Realty": 0.8576886341929322,
+      "Services": 0.623279098873592,
+      "macro": 0.8187119853499644
+    },
+    "rank_common": {
+      "Goods": 0.9007923930269414,
+      "Transport": 0.911450701276952,
+      "Realty": 0.8522935779816514,
+      "Services": 0.6488294314381271,
+      "macro": 0.8283415259309179
+    },
+    "rank_separate": {
+      "Goods": 0.9016077170418006,
+      "Transport": 0.9121068504954761,
+      "Realty": 0.8623326959847036,
+      "Services": 0.6547743966421826,
+      "macro": 0.8327054150410408
+    },
+    "context_common": {
+      "Goods": 0.9038461538461539,
+      "Transport": 0.9144542772861357,
+      "Realty": 0.8548837209302326,
+      "Services": 0.6757990867579908,
+      "macro": 0.8372458097051283
+    },
+    "context_separate": {
+      "Goods": 0.903932946486138,
+      "Transport": 0.9166302924487123,
+      "Realty": 0.861656294877932,
+      "Services": 0.6773504273504274,
+      "macro": 0.8398924902908025
+    },
+    "specialized_common": {
+      "Goods": 0.901462174189447,
+      "Transport": 0.9133528673084973,
+      "Realty": 0.8531983433041878,
+      "Services": 0.682454251883746,
+      "macro": 0.8376169091714695
+    },
+    "specialized_separate": {
+      "Goods": 0.903932946486138,
+      "Transport": 0.9166302924487123,
+      "Realty": 0.861656294877932,
+      "Services": 0.682454251883746,
+      "macro": 0.841168446424132
+    },
+    "v2_common": {
+      "Goods": 0.9033693579148124,
+      "Transport": 0.9141900376726664,
+      "Realty": 0.8531983433041878,
+      "Services": 0.6846071044133477,
+      "macro": 0.8388412108262535
+    },
+    "v2_separate": {
+      "Goods": 0.9058671824629272,
+      "Transport": 0.9166302924487123,
+      "Realty": 0.861656294877932,
+      "Services": 0.6846071044133477,
+      "macro": 0.8421902185507298
+    },
+    "regex_only": {
+      "Goods": 0.9030206677265501,
+      "Transport": 0.911339341857053,
+      "Realty": 0.8493530499075785,
+      "Services": 0.6846071044133477,
+      "macro": 0.8370800409761323
+    },
+    "no_crf_only": {
+      "Goods": 0.9030206677265501,
+      "Transport": 0.9137353433835846,
+      "Realty": 0.8520055325034578,
+      "Services": 0.6846071044133477,
+      "macro": 0.8383421620067351
+    },
+    "largest": {
+      "Goods": 0.9001907183725365,
+      "Transport": 0.907074089577229,
+      "Realty": 0.8559595029912563,
+      "Services": 0.6889128094725512,
+      "macro": 0.8380342801033933
+    }
+  },
+  "val": {
+    "v1": {
+      "Goods": 0.9394904458598726,
+      "Transport": 0.9222447599729547,
+      "Realty": 0.8360128617363344,
+      "Services": 0.65,
+      "macro": 0.8369370168922905
+    },
+    "crf_only_0.7": {
+      "Goods": 0.9363057324840764,
+      "Transport": 0.9223497636731938,
+      "Realty": 0.8407643312101911,
+      "Services": 0.65,
+      "macro": 0.8373549568418653
+    },
+    "crf_only_1.0": {
+      "Goods": 0.9363057324840764,
+      "Transport": 0.9204851752021563,
+      "Realty": 0.8407643312101911,
+      "Services": 0.65,
+      "macro": 0.836888809724106
+    },
+    "rank_common": {
+      "Goods": 0.9278996865203761,
+      "Transport": 0.9323607427055703,
+      "Realty": 0.8571428571428571,
+      "Services": 0.6741573033707865,
+      "macro": 0.8478901474348975
+    },
+    "rank_separate": {
+      "Goods": 0.9289099526066351,
+      "Transport": 0.9251700680272109,
+      "Realty": 0.8653846153846154,
+      "Services": 0.6595744680851063,
+      "macro": 0.8447597760258919
+    },
+    "context_common": {
+      "Goods": 0.9379968203497615,
+      "Transport": 0.9373333333333334,
+      "Realty": 0.8652037617554859,
+      "Services": 0.6428571428571429,
+      "macro": 0.8458477645739308
+    },
+    "context_separate": {
+      "Goods": 0.937799043062201,
+      "Transport": 0.921595598349381,
+      "Realty": 0.8690095846645367,
+      "Services": 0.6666666666666666,
+      "macro": 0.8487677231856963
+    },
+    "specialized_common": {
+      "Goods": 0.939873417721519,
+      "Transport": 0.935633709356337,
+      "Realty": 0.8633540372670807,
+      "Services": 0.7083333333333334,
+      "macro": 0.8617986244195676
+    },
+    "specialized_separate": {
+      "Goods": 0.937799043062201,
+      "Transport": 0.921595598349381,
+      "Realty": 0.8690095846645367,
+      "Services": 0.7083333333333334,
+      "macro": 0.859184389852363
+    },
+    "v2_common": {
+      "Goods": 0.939873417721519,
+      "Transport": 0.9369608493696084,
+      "Realty": 0.8633540372670807,
+      "Services": 0.7083333333333334,
+      "macro": 0.8621304094228854
+    },
+    "v2_separate": {
+      "Goods": 0.937799043062201,
+      "Transport": 0.922971114167813,
+      "Realty": 0.8690095846645367,
+      "Services": 0.7083333333333334,
+      "macro": 0.859528268806971
+    },
+    "regex_only": {
+      "Goods": 0.939873417721519,
+      "Transport": 0.9361702127659575,
+      "Realty": 0.8553459119496856,
+      "Services": 0.7083333333333334,
+      "macro": 0.8599307189426239
+    },
+    "no_crf_only": {
+      "Goods": 0.939873417721519,
+      "Transport": 0.9369608493696084,
+      "Realty": 0.8633540372670807,
+      "Services": 0.7083333333333334,
+      "macro": 0.8621304094228854
+    },
+    "largest": {
+      "Goods": 0.9430379746835443,
+      "Transport": 0.935633709356337,
+      "Realty": 0.8633540372670807,
+      "Services": 0.6875,
+      "macro": 0.8573814303267405
+    }
+  },
+  "val_analysis": {
+    "slices": {
+      "Realty": {
+        "size": 687,
+        "v1": {
+          "P": 154,
+          "T": 157,
+          "C": 130,
+          "precision": 0.8441558441558441,
+          "recall": 0.8280254777070064,
+          "f1": 0.8360128617363344,
+          "false_positives": 10,
+          "missed": 13,
+          "wrong_price": 14,
+          "boundary": 5
+        },
+        "v2": {
+          "P": 165,
+          "T": 157,
+          "C": 139,
+          "precision": 0.8424242424242424,
+          "recall": 0.8853503184713376,
+          "f1": 0.8633540372670807,
+          "false_positives": 15,
+          "missed": 7,
+          "wrong_price": 11,
+          "boundary": 5
+        }
+      },
+      "Services": {
+        "size": 593,
+        "v1": {
+          "P": 33,
+          "T": 47,
+          "C": 26,
+          "precision": 0.7878787878787878,
+          "recall": 0.5531914893617021,
+          "f1": 0.65,
+          "false_positives": 4,
+          "missed": 18,
+          "wrong_price": 3,
+          "boundary": 0
+        },
+        "v2": {
+          "P": 49,
+          "T": 47,
+          "C": 34,
+          "precision": 0.6938775510204082,
+          "recall": 0.723404255319149,
+          "f1": 0.7083333333333334,
+          "false_positives": 10,
+          "missed": 8,
+          "wrong_price": 5,
+          "boundary": 1
+        }
+      },
+      "multiple": {
+        "size": 978,
+        "v1": {
+          "P": 362,
+          "T": 409,
+          "C": 297,
+          "precision": 0.8204419889502762,
+          "recall": 0.726161369193154,
+          "f1": 0.7704280155642024,
+          "false_positives": 22,
+          "missed": 69,
+          "wrong_price": 43,
+          "boundary": 6
+        },
+        "v2": {
+          "P": 419,
+          "T": 409,
+          "C": 337,
+          "precision": 0.8042959427207638,
+          "recall": 0.823960880195599,
+          "f1": 0.8140096618357487,
+          "false_positives": 39,
+          "missed": 29,
+          "wrong_price": 43,
+          "boundary": 10
+        }
+      },
+      "Transport": {
+        "size": 1433,
+        "v1": {
+          "P": 734,
+          "T": 745,
+          "C": 682,
+          "precision": 0.9291553133514986,
+          "recall": 0.9154362416107382,
+          "f1": 0.9222447599729547,
+          "false_positives": 24,
+          "missed": 35,
+          "wrong_price": 28,
+          "boundary": 7
+        },
+        "v2": {
+          "P": 762,
+          "T": 745,
+          "C": 706,
+          "precision": 0.926509186351706,
+          "recall": 0.9476510067114094,
+          "f1": 0.9369608493696084,
+          "false_positives": 29,
+          "missed": 12,
+          "wrong_price": 27,
+          "boundary": 11
+        }
+      },
+      "Goods": {
+        "size": 908,
+        "v1": {
+          "P": 313,
+          "T": 315,
+          "C": 295,
+          "precision": 0.9424920127795527,
+          "recall": 0.9365079365079365,
+          "f1": 0.9394904458598726,
+          "false_positives": 10,
+          "missed": 12,
+          "wrong_price": 8,
+          "boundary": 2
+        },
+        "v2": {
+          "P": 317,
+          "T": 315,
+          "C": 297,
+          "precision": 0.9369085173501577,
+          "recall": 0.9428571428571428,
+          "f1": 0.939873417721519,
+          "false_positives": 10,
+          "missed": 8,
+          "wrong_price": 10,
+          "boundary": 1
+        }
+      }
+    },
+    "formats": {
+      "spaced": {
+        "T": 28,
+        "v1": 25,
+        "v2": 26,
+        "available": 28
+      },
+      "digits": {
+        "T": 722,
+        "v1": 663,
+        "v2": 681,
+        "available": 719
+      },
+      "dot_or_comma": {
+        "T": 135,
+        "v1": 122,
+        "v2": 128,
+        "available": 132
+      },
+      "millions": {
+        "T": 50,
+        "v1": 37,
+        "v2": 45,
+        "available": 50
+      },
+      "thousands_or_abbreviation": {
+        "T": 197,
+        "v1": 175,
+        "v2": 182,
+        "available": 193
+      },
+      "words": {
+        "T": 13,
+        "v1": 8,
+        "v2": 10,
+        "available": 13
+      },
+      "currency": {
+        "T": 110,
+        "v1": 100,
+        "v2": 101,
+        "available": 106
+      },
+      "other": {
+        "T": 9,
+        "v1": 3,
+        "v2": 3,
+        "available": 7
+      }
+    },
+    "sources": {
+      "Realty": {
+        "both": 142,
+        "missed_v1_both": 7,
+        "regex": 5,
+        "neither": 5,
+        "crf": 5,
+        "missed_v1_crf": 3,
+        "missed_v1_regex": 2,
+        "missed_v1_neither": 1
+      },
+      "Transport": {
+        "both": 726,
+        "missed_v1_both": 26,
+        "regex": 8,
+        "neither": 8,
+        "missed_v1_neither": 3,
+        "missed_v1_regex": 3,
+        "crf": 3,
+        "missed_v1_crf": 3
+      },
+      "Goods": {
+        "both": 309,
+        "neither": 2,
+        "missed_v1_neither": 1,
+        "regex": 4,
+        "missed_v1_regex": 2,
+        "missed_v1_both": 9
+      },
+      "Services": {
+        "both": 44,
+        "missed_v1_both": 15,
+        "neither": 2,
+        "missed_v1_neither": 2,
+        "crf": 1,
+        "missed_v1_crf": 1
+      }
+    },
+    "spans": {
+      "crf_not_regex": 201,
+      "crf_not_regex_hit": 9,
+      "crf_only": 193,
+      "crf_only_hit": 4,
+      "compound": 9,
+      "compound_hit": 6
+    },
+    "changes": {
+      "Realty": {
+        "price_fixed": 9,
+        "none_lost": 5,
+        "price_both_wrong": 3
+      },
+      "Goods": {
+        "price_lost": 7,
+        "none_lost": 3,
+        "none_fixed": 3,
+        "price_fixed": 9,
+        "price_both_wrong": 1
+      },
+      "Transport": {
+        "price_fixed": 29,
+        "price_lost": 5,
+        "none_fixed": 2,
+        "price_both_wrong": 6,
+        "none_lost": 7
+      },
+      "Services": {
+        "price_fixed": 8,
+        "none_lost": 6,
+        "price_both_wrong": 3
+      }
+    },
+    "delta_macro_95": [
+      -0.0009375621905106285,
+      0.05275685568151134
+    ],
+    "without_overlaps": {
+      "size": 3617,
+      "v1": 0.8369106948746781,
+      "v2": 0.8621094661834733
+    },
+    "service_error_signals": {
+      "v1_miss": {
+        "total": 18,
+        "absent": 2,
+        "price_question": 0,
+        "competitor": 0,
+        "seller_request": 3,
+        "seller_before_match": 1,
+        "seller_refusal": 5,
+        "budget_offer": 3,
+        "service_rate": 0,
+        "details": 0,
+        "announced": 0
+      },
+      "v1_wrong": {
+        "total": 3,
+        "absent": 0,
+        "price_question": 0,
+        "competitor": 0,
+        "seller_request": 1,
+        "seller_before_match": 0,
+        "seller_refusal": 2,
+        "budget_offer": 0,
+        "service_rate": 0,
+        "details": 0,
+        "announced": 0
+      },
+      "v2_wrong": {
+        "total": 5,
+        "absent": 0,
+        "price_question": 0,
+        "competitor": 0,
+        "seller_request": 2,
+        "seller_before_match": 1,
+        "seller_refusal": 2,
+        "budget_offer": 1,
+        "service_rate": 0,
+        "details": 0,
+        "announced": 0
+      },
+      "v2_fp": {
+        "total": 10,
+        "absent": 0,
+        "price_question": 0,
+        "competitor": 2,
+        "seller_request": 1,
+        "seller_before_match": 1,
+        "seller_refusal": 2,
+        "budget_offer": 3,
+        "service_rate": 0,
+        "details": 0,
+        "announced": 1
+      },
+      "v1_fp": {
+        "total": 4,
+        "absent": 0,
+        "price_question": 0,
+        "competitor": 1,
+        "seller_request": 0,
+        "seller_before_match": 1,
+        "seller_refusal": 0,
+        "budget_offer": 0,
+        "service_rate": 0,
+        "details": 0,
+        "announced": 1
+      },
+      "v2_miss": {
+        "total": 8,
+        "absent": 2,
+        "price_question": 0,
+        "competitor": 0,
+        "seller_request": 0,
+        "seller_before_match": 0,
+        "seller_refusal": 4,
+        "budget_offer": 0,
+        "service_rate": 0,
+        "details": 0,
+        "announced": 0
+      }
+    },
+    "v1": {
+      "scores": {
+        "macro": {
+          "precision": 0.8759204895414208,
+          "recall": 0.8082902862968459,
+          "f1": 0.8369370168922905,
+          "candidate_recall": 0.9771280533424783
+        },
+        "micro": {
+          "P": 1234,
+          "T": 1264,
+          "C": 1133,
+          "precision": 0.9181523500810372,
+          "recall": 0.8963607594936709,
+          "f1": 0.9071257005604484,
+          "false_positives": 48,
+          "missed": 78,
+          "wrong_price": 53,
+          "boundary": 14,
+          "candidate_hits": 1247,
+          "candidate_recall": 0.9865506329113924
+        },
+        "Goods": {
+          "P": 313,
+          "T": 315,
+          "C": 295,
+          "precision": 0.9424920127795527,
+          "recall": 0.9365079365079365,
+          "f1": 0.9394904458598726,
+          "false_positives": 10,
+          "missed": 12,
+          "wrong_price": 8,
+          "boundary": 2,
+          "candidate_hits": 313,
+          "candidate_recall": 0.9936507936507937
+        },
+        "Transport": {
+          "P": 734,
+          "T": 745,
+          "C": 682,
+          "precision": 0.9291553133514986,
+          "recall": 0.9154362416107382,
+          "f1": 0.9222447599729547,
+          "false_positives": 24,
+          "missed": 35,
+          "wrong_price": 28,
+          "boundary": 7,
+          "candidate_hits": 737,
+          "candidate_recall": 0.9892617449664429
+        },
+        "Realty": {
+          "P": 154,
+          "T": 157,
+          "C": 130,
+          "precision": 0.8441558441558441,
+          "recall": 0.8280254777070064,
+          "f1": 0.8360128617363344,
+          "false_positives": 10,
+          "missed": 13,
+          "wrong_price": 14,
+          "boundary": 5,
+          "candidate_hits": 152,
+          "candidate_recall": 0.9681528662420382
+        },
+        "Services": {
+          "P": 33,
+          "T": 47,
+          "C": 26,
+          "precision": 0.7878787878787878,
+          "recall": 0.5531914893617021,
+          "f1": 0.65,
+          "false_positives": 4,
+          "missed": 18,
+          "wrong_price": 3,
+          "boundary": 0,
+          "candidate_hits": 45,
+          "candidate_recall": 0.9574468085106383
+        }
+      },
+      "error_tags": {
+        "seller_only": 0,
+        "missed": 78,
+        "false_positive": 48,
+        "abbreviation": 55,
+        "boundary": 14,
+        "absent_candidate": 17,
+        "ambiguous_location": 22,
+        "words": 6,
+        "lower_than_available_gold": 11,
+        "discount_near_prediction": 3,
+        "shipping_near_prediction": 2
+      }
+    },
+    "v2": {
+      "scores": {
+        "macro": {
+          "precision": 0.8499298742866286,
+          "recall": 0.8748156808397597,
+          "f1": 0.8621304094228854,
+          "candidate_recall": 0.9774636238122769
+        },
+        "micro": {
+          "P": 1293,
+          "T": 1264,
+          "C": 1176,
+          "precision": 0.9095127610208816,
+          "recall": 0.930379746835443,
+          "f1": 0.919827923347673,
+          "false_positives": 64,
+          "missed": 35,
+          "wrong_price": 53,
+          "boundary": 18,
+          "candidate_hits": 1248,
+          "candidate_recall": 0.9873417721518988
+        },
+        "Goods": {
+          "P": 317,
+          "T": 315,
+          "C": 297,
+          "precision": 0.9369085173501577,
+          "recall": 0.9428571428571428,
+          "f1": 0.939873417721519,
+          "false_positives": 10,
+          "missed": 8,
+          "wrong_price": 10,
+          "boundary": 1,
+          "candidate_hits": 313,
+          "candidate_recall": 0.9936507936507937
+        },
+        "Transport": {
+          "P": 762,
+          "T": 745,
+          "C": 706,
+          "precision": 0.926509186351706,
+          "recall": 0.9476510067114094,
+          "f1": 0.9369608493696084,
+          "false_positives": 29,
+          "missed": 12,
+          "wrong_price": 27,
+          "boundary": 11,
+          "candidate_hits": 738,
+          "candidate_recall": 0.9906040268456375
+        },
+        "Realty": {
+          "P": 165,
+          "T": 157,
+          "C": 139,
+          "precision": 0.8424242424242424,
+          "recall": 0.8853503184713376,
+          "f1": 0.8633540372670807,
+          "false_positives": 15,
+          "missed": 7,
+          "wrong_price": 11,
+          "boundary": 5,
+          "candidate_hits": 152,
+          "candidate_recall": 0.9681528662420382
+        },
+        "Services": {
+          "P": 49,
+          "T": 47,
+          "C": 34,
+          "precision": 0.6938775510204082,
+          "recall": 0.723404255319149,
+          "f1": 0.7083333333333334,
+          "false_positives": 10,
+          "missed": 8,
+          "wrong_price": 5,
+          "boundary": 1,
+          "candidate_hits": 45,
+          "candidate_recall": 0.9574468085106383
+        }
+      },
+      "error_tags": {
+        "seller_only": 0,
+        "false_positive": 64,
+        "abbreviation": 47,
+        "boundary": 18,
+        "lower_than_available_gold": 11,
+        "ambiguous_location": 16,
+        "discount_near_prediction": 4,
+        "absent_candidate": 16,
+        "missed": 35,
+        "shipping_near_prediction": 2,
+        "words": 5
+      }
+    }
+  },
+  "control_analysis": {
+    "slices": {
+      "Services": {
+        "size": 878,
+        "v1": {
+          "P": 83,
+          "T": 105,
+          "C": 56,
+          "precision": 0.6746987951807228,
+          "recall": 0.5333333333333333,
+          "f1": 0.5957446808510638,
+          "false_positives": 20,
+          "missed": 42,
+          "wrong_price": 7,
+          "boundary": 0
+        },
+        "v2": {
+          "P": 114,
+          "T": 105,
+          "C": 74,
+          "precision": 0.6491228070175439,
+          "recall": 0.7047619047619048,
+          "f1": 0.6757990867579908,
+          "false_positives": 33,
+          "missed": 24,
+          "wrong_price": 7,
+          "boundary": 1
+        }
+      },
+      "multiple": {
+        "size": 1224,
+        "v1": {
+          "P": 432,
+          "T": 510,
+          "C": 330,
+          "precision": 0.7638888888888888,
+          "recall": 0.6470588235294118,
+          "f1": 0.7006369426751592,
+          "false_positives": 26,
+          "missed": 104,
+          "wrong_price": 76,
+          "boundary": 12
+        },
+        "v2": {
+          "P": 514,
+          "T": 510,
+          "C": 382,
+          "precision": 0.7431906614785992,
+          "recall": 0.7490196078431373,
+          "f1": 0.74609375,
+          "false_positives": 57,
+          "missed": 53,
+          "wrong_price": 75,
+          "boundary": 16
+        }
+      },
+      "Transport": {
+        "size": 1218,
+        "v1": {
+          "P": 588,
+          "T": 604,
+          "C": 539,
+          "precision": 0.9166666666666666,
+          "recall": 0.8923841059602649,
+          "f1": 0.9043624161073825,
+          "false_positives": 12,
+          "missed": 28,
+          "wrong_price": 37,
+          "boundary": 8
+        },
+        "v2": {
+          "P": 609,
+          "T": 604,
+          "C": 555,
+          "precision": 0.9113300492610837,
+          "recall": 0.9188741721854304,
+          "f1": 0.9150865622423743,
+          "false_positives": 22,
+          "missed": 17,
+          "wrong_price": 32,
+          "boundary": 8
+        }
+      },
+      "Realty": {
+        "size": 910,
+        "v1": {
+          "P": 270,
+          "T": 281,
+          "C": 228,
+          "precision": 0.8444444444444444,
+          "recall": 0.8113879003558719,
+          "f1": 0.8275862068965517,
+          "false_positives": 16,
+          "missed": 27,
+          "wrong_price": 26,
+          "boundary": 12
+        },
+        "v2": {
+          "P": 284,
+          "T": 281,
+          "C": 238,
+          "precision": 0.8380281690140845,
+          "recall": 0.8469750889679716,
+          "f1": 0.8424778761061947,
+          "false_positives": 18,
+          "missed": 15,
+          "wrong_price": 28,
+          "boundary": 12
+        }
+      },
+      "Goods": {
+        "size": 971,
+        "v1": {
+          "P": 360,
+          "T": 371,
+          "C": 328,
+          "precision": 0.9111111111111111,
+          "recall": 0.8840970350404312,
+          "f1": 0.8974008207934336,
+          "false_positives": 16,
+          "missed": 27,
+          "wrong_price": 16,
+          "boundary": 2
+        },
+        "v2": {
+          "P": 378,
+          "T": 371,
+          "C": 338,
+          "precision": 0.8941798941798942,
+          "recall": 0.9110512129380054,
+          "f1": 0.9025367156208278,
+          "false_positives": 23,
+          "missed": 16,
+          "wrong_price": 17,
+          "boundary": 4
+        }
+      }
+    },
+    "formats": {
+      "dot_or_comma": {
+        "T": 135,
+        "v1": 115,
+        "v2": 122,
+        "available": 135
+      },
+      "digits": {
+        "T": 750,
+        "v1": 642,
+        "v2": 675,
+        "available": 748
+      },
+      "millions": {
+        "T": 70,
+        "v1": 61,
+        "v2": 65,
+        "available": 70
+      },
+      "currency": {
+        "T": 135,
+        "v1": 112,
+        "v2": 116,
+        "available": 133
+      },
+      "spaced": {
+        "T": 36,
+        "v1": 34,
+        "v2": 33,
+        "available": 35
+      },
+      "words": {
+        "T": 16,
+        "v1": 6,
+        "v2": 9,
+        "available": 13
+      },
+      "thousands_or_abbreviation": {
+        "T": 212,
+        "v1": 180,
+        "v2": 184,
+        "available": 203
+      },
+      "other": {
+        "T": 7,
+        "v1": 1,
+        "v2": 1,
+        "available": 1
+      }
+    },
+    "sources": {
+      "Services": {
+        "both": 94,
+        "missed_v1_both": 31,
+        "regex": 9,
+        "missed_v1_regex": 9,
+        "neither": 2,
+        "missed_v1_neither": 2
+      },
+      "Transport": {
+        "both": 585,
+        "regex": 4,
+        "neither": 11,
+        "missed_v1_both": 20,
+        "missed_v1_neither": 4,
+        "missed_v1_regex": 1,
+        "crf": 4,
+        "missed_v1_crf": 3
+      },
+      "Goods": {
+        "both": 363,
+        "missed_v1_both": 24,
+        "neither": 2,
+        "regex": 5,
+        "missed_v1_regex": 1,
+        "missed_v1_neither": 1,
+        "crf": 1,
+        "missed_v1_crf": 1
+      },
+      "Realty": {
+        "both": 260,
+        "missed_v1_both": 17,
+        "neither": 9,
+        "regex": 4,
+        "crf": 8,
+        "missed_v1_neither": 4,
+        "missed_v1_crf": 6
+      }
+    },
+    "spans": {
+      "crf_not_regex": 198,
+      "crf_not_regex_hit": 15,
+      "crf_only": 195,
+      "crf_only_hit": 12,
+      "compound": 11,
+      "compound_hit": 4
+    },
+    "changes": {
+      "Transport": {
+        "price_fixed": 20,
+        "none_lost": 10,
+        "price_both_wrong": 7,
+        "price_lost": 4
+      },
+      "Services": {
+        "price_fixed": 20,
+        "price_lost": 2,
+        "price_both_wrong": 7,
+        "none_lost": 13
+      },
+      "Goods": {
+        "none_lost": 7,
+        "price_both_wrong": 4,
+        "price_fixed": 12,
+        "none_both_wrong": 1,
+        "price_lost": 2
+      },
+      "Realty": {
+        "price_both_wrong": 4,
+        "price_fixed": 14,
+        "none_lost": 4,
+        "price_lost": 4,
+        "none_fixed": 2
+      }
+    },
+    "delta_macro_95": [
+      0.007863880398562995,
+      0.048021718850240425
+    ],
+    "without_overlaps": {
+      "size": 3977,
+      "v1": 0.8062735311621079,
+      "v2": 0.833975060181847
+    },
+    "service_error_signals": {
+      "v1_miss": {
+        "total": 42,
+        "absent": 2,
+        "price_question": 2,
+        "competitor": 3,
+        "seller_request": 9,
+        "seller_before_match": 1,
+        "seller_refusal": 19,
+        "budget_offer": 10,
+        "service_rate": 3,
+        "details": 2,
+        "announced": 4
+      },
+      "v2_miss": {
+        "total": 24,
+        "absent": 1,
+        "price_question": 2,
+        "competitor": 2,
+        "seller_request": 3,
+        "seller_before_match": 2,
+        "seller_refusal": 13,
+        "budget_offer": 5,
+        "service_rate": 3,
+        "details": 2,
+        "announced": 2
+      },
+      "v2_wrong": {
+        "total": 7,
+        "absent": 0,
+        "price_question": 0,
+        "competitor": 2,
+        "seller_request": 3,
+        "seller_before_match": 1,
+        "seller_refusal": 1,
+        "budget_offer": 3,
+        "service_rate": 1,
+        "details": 0,
+        "announced": 0
+      },
+      "v1_wrong": {
+        "total": 7,
+        "absent": 0,
+        "price_question": 0,
+        "competitor": 1,
+        "seller_request": 1,
+        "seller_before_match": 3,
+        "seller_refusal": 1,
+        "budget_offer": 2,
+        "service_rate": 0,
+        "details": 0,
+        "announced": 0
+      },
+      "v1_fp": {
+        "total": 20,
+        "absent": 0,
+        "price_question": 0,
+        "competitor": 1,
+        "seller_request": 4,
+        "seller_before_match": 1,
+        "seller_refusal": 8,
+        "budget_offer": 3,
+        "service_rate": 1,
+        "details": 0,
+        "announced": 2
+      },
+      "v2_fp": {
+        "total": 33,
+        "absent": 0,
+        "price_question": 0,
+        "competitor": 1,
+        "seller_request": 6,
+        "seller_before_match": 1,
+        "seller_refusal": 12,
+        "budget_offer": 4,
+        "service_rate": 2,
+        "details": 1,
+        "announced": 6
+      }
+    },
+    "v1": {
+      "scores": {
+        "macro": {
+          "precision": 0.8367302543507362,
+          "recall": 0.7803005936724754,
+          "f1": 0.8062735311621079,
+          "candidate_recall": 0.9813302887730437
+        },
+        "micro": {
+          "P": 1301,
+          "T": 1361,
+          "C": 1151,
+          "precision": 0.8847040737893928,
+          "recall": 0.8457016899338722,
+          "f1": 0.864763335837716,
+          "false_positives": 64,
+          "missed": 124,
+          "wrong_price": 86,
+          "boundary": 22,
+          "candidate_hits": 1337,
+          "candidate_recall": 0.9823659074210139
+        },
+        "Goods": {
+          "P": 360,
+          "T": 371,
+          "C": 328,
+          "precision": 0.9111111111111111,
+          "recall": 0.8840970350404312,
+          "f1": 0.8974008207934336,
+          "false_positives": 16,
+          "missed": 27,
+          "wrong_price": 16,
+          "boundary": 2,
+          "candidate_hits": 369,
+          "candidate_recall": 0.9946091644204852
+        },
+        "Transport": {
+          "P": 588,
+          "T": 604,
+          "C": 539,
+          "precision": 0.9166666666666666,
+          "recall": 0.8923841059602649,
+          "f1": 0.9043624161073825,
+          "false_positives": 12,
+          "missed": 28,
+          "wrong_price": 37,
+          "boundary": 8,
+          "candidate_hits": 593,
+          "candidate_recall": 0.9817880794701986
+        },
+        "Realty": {
+          "P": 270,
+          "T": 281,
+          "C": 228,
+          "precision": 0.8444444444444444,
+          "recall": 0.8113879003558719,
+          "f1": 0.8275862068965517,
+          "false_positives": 16,
+          "missed": 27,
+          "wrong_price": 26,
+          "boundary": 12,
+          "candidate_hits": 272,
+          "candidate_recall": 0.9679715302491103
+        },
+        "Services": {
+          "P": 83,
+          "T": 105,
+          "C": 56,
+          "precision": 0.6746987951807228,
+          "recall": 0.5333333333333333,
+          "f1": 0.5957446808510638,
+          "false_positives": 20,
+          "missed": 42,
+          "wrong_price": 7,
+          "boundary": 0,
+          "candidate_hits": 103,
+          "candidate_recall": 0.9809523809523809
+        }
+      },
+      "error_tags": {
+        "seller_only": 0,
+        "missed": 124,
+        "lower_than_available_gold": 24,
+        "abbreviation": 81,
+        "false_positive": 64,
+        "words": 10,
+        "ambiguous_location": 22,
+        "absent_candidate": 24,
+        "boundary": 22,
+        "shipping_near_prediction": 3,
+        "discount_near_prediction": 5
+      }
+    },
+    "v2": {
+      "scores": {
+        "macro": {
+          "precision": 0.8231652298681515,
+          "recall": 0.8454155947133281,
+          "f1": 0.833975060181847,
+          "candidate_recall": 0.9817441960578119
+        },
+        "micro": {
+          "P": 1385,
+          "T": 1361,
+          "C": 1205,
+          "precision": 0.8700361010830325,
+          "recall": 0.8853783982365907,
+          "f1": 0.8776402039329935,
+          "false_positives": 96,
+          "missed": 72,
+          "wrong_price": 84,
+          "boundary": 25,
+          "candidate_hits": 1338,
+          "candidate_recall": 0.9831006612784717
+        },
+        "Goods": {
+          "P": 378,
+          "T": 371,
+          "C": 338,
+          "precision": 0.8941798941798942,
+          "recall": 0.9110512129380054,
+          "f1": 0.9025367156208278,
+          "false_positives": 23,
+          "missed": 16,
+          "wrong_price": 17,
+          "boundary": 4,
+          "candidate_hits": 369,
+          "candidate_recall": 0.9946091644204852
+        },
+        "Transport": {
+          "P": 609,
+          "T": 604,
+          "C": 555,
+          "precision": 0.9113300492610837,
+          "recall": 0.9188741721854304,
+          "f1": 0.9150865622423743,
+          "false_positives": 22,
+          "missed": 17,
+          "wrong_price": 32,
+          "boundary": 8,
+          "candidate_hits": 594,
+          "candidate_recall": 0.9834437086092715
+        },
+        "Realty": {
+          "P": 284,
+          "T": 281,
+          "C": 238,
+          "precision": 0.8380281690140845,
+          "recall": 0.8469750889679716,
+          "f1": 0.8424778761061947,
+          "false_positives": 18,
+          "missed": 15,
+          "wrong_price": 28,
+          "boundary": 12,
+          "candidate_hits": 272,
+          "candidate_recall": 0.9679715302491103
+        },
+        "Services": {
+          "P": 114,
+          "T": 105,
+          "C": 74,
+          "precision": 0.6491228070175439,
+          "recall": 0.7047619047619048,
+          "f1": 0.6757990867579908,
+          "false_positives": 33,
+          "missed": 24,
+          "wrong_price": 7,
+          "boundary": 1,
+          "candidate_hits": 103,
+          "candidate_recall": 0.9809523809523809
+        }
+      },
+      "error_tags": {
+        "seller_only": 0,
+        "missed": 72,
+        "abbreviation": 80,
+        "false_positive": 96,
+        "ambiguous_location": 19,
+        "lower_than_available_gold": 26,
+        "words": 10,
+        "absent_candidate": 23,
+        "boundary": 25,
+        "discount_near_prediction": 7,
+        "shipping_near_prediction": 5
+      }
+    }
+  },
+  "services_thresholds": {
+    "v1": {
+      "0.15": {
+        "P": 66,
+        "T": 47,
+        "C": 37,
+        "precision": 0.5606060606060606,
+        "recall": 0.7872340425531915,
+        "f1": 0.6548672566371682,
+        "false_positives": 22,
+        "missed": 3,
+        "wrong_price": 7,
+        "boundary": 1
+      },
+      "0.2": {
+        "P": 55,
+        "T": 47,
+        "C": 32,
+        "precision": 0.5818181818181818,
+        "recall": 0.6808510638297872,
+        "f1": 0.6274509803921569,
+        "false_positives": 16,
+        "missed": 8,
+        "wrong_price": 7,
+        "boundary": 1
+      },
+      "0.24": {
+        "P": 52,
+        "T": 47,
+        "C": 30,
+        "precision": 0.5769230769230769,
+        "recall": 0.6382978723404256,
+        "f1": 0.6060606060606061,
+        "false_positives": 15,
+        "missed": 10,
+        "wrong_price": 7,
+        "boundary": 1
+      },
+      "0.28": {
+        "P": 47,
+        "T": 47,
+        "C": 29,
+        "precision": 0.6170212765957447,
+        "recall": 0.6170212765957447,
+        "f1": 0.6170212765957447,
+        "false_positives": 13,
+        "missed": 13,
+        "wrong_price": 5,
+        "boundary": 0
+      },
+      "0.32": {
+        "P": 42,
+        "T": 47,
+        "C": 27,
+        "precision": 0.6428571428571429,
+        "recall": 0.574468085106383,
+        "f1": 0.6067415730337079,
+        "false_positives": 11,
+        "missed": 16,
+        "wrong_price": 4,
+        "boundary": 0
+      },
+      "0.36": {
+        "P": 40,
+        "T": 47,
+        "C": 26,
+        "precision": 0.65,
+        "recall": 0.5531914893617021,
+        "f1": 0.5977011494252874,
+        "false_positives": 10,
+        "missed": 17,
+        "wrong_price": 4,
+        "boundary": 0
+      },
+      "0.4": {
+        "P": 37,
+        "T": 47,
+        "C": 26,
+        "precision": 0.7027027027027027,
+        "recall": 0.5531914893617021,
+        "f1": 0.6190476190476191,
+        "false_positives": 8,
+        "missed": 18,
+        "wrong_price": 3,
+        "boundary": 0
+      },
+      "0.44": {
+        "P": 33,
+        "T": 47,
+        "C": 26,
+        "precision": 0.7878787878787878,
+        "recall": 0.5531914893617021,
+        "f1": 0.65,
+        "false_positives": 4,
+        "missed": 18,
+        "wrong_price": 3,
+        "boundary": 0
+      }
+    },
+    "v2": {
+      "0.15": {
+        "P": 64,
+        "T": 47,
+        "C": 39,
+        "precision": 0.609375,
+        "recall": 0.8297872340425532,
+        "f1": 0.7027027027027027,
+        "false_positives": 19,
+        "missed": 2,
+        "wrong_price": 6,
+        "boundary": 1
+      },
+      "0.2": {
+        "P": 55,
+        "T": 47,
+        "C": 36,
+        "precision": 0.6545454545454545,
+        "recall": 0.7659574468085106,
+        "f1": 0.7058823529411765,
+        "false_positives": 14,
+        "missed": 6,
+        "wrong_price": 5,
+        "boundary": 1
+      },
+      "0.24": {
+        "P": 52,
+        "T": 47,
+        "C": 36,
+        "precision": 0.6923076923076923,
+        "recall": 0.7659574468085106,
+        "f1": 0.7272727272727273,
+        "false_positives": 11,
+        "missed": 6,
+        "wrong_price": 5,
+        "boundary": 1
+      },
+      "0.28": {
+        "P": 51,
+        "T": 47,
+        "C": 35,
+        "precision": 0.6862745098039216,
+        "recall": 0.7446808510638298,
+        "f1": 0.7142857142857143,
+        "false_positives": 11,
+        "missed": 7,
+        "wrong_price": 5,
+        "boundary": 1
+      },
+      "0.32": {
+        "P": 49,
+        "T": 47,
+        "C": 34,
+        "precision": 0.6938775510204082,
+        "recall": 0.723404255319149,
+        "f1": 0.7083333333333334,
+        "false_positives": 10,
+        "missed": 8,
+        "wrong_price": 5,
+        "boundary": 1
+      },
+      "0.36": {
+        "P": 45,
+        "T": 47,
+        "C": 30,
+        "precision": 0.6666666666666666,
+        "recall": 0.6382978723404256,
+        "f1": 0.6521739130434783,
+        "false_positives": 10,
+        "missed": 12,
+        "wrong_price": 5,
+        "boundary": 1
+      },
+      "0.4": {
+        "P": 42,
+        "T": 47,
+        "C": 28,
+        "precision": 0.6666666666666666,
+        "recall": 0.5957446808510638,
+        "f1": 0.6292134831460674,
+        "false_positives": 9,
+        "missed": 14,
+        "wrong_price": 5,
+        "boundary": 1
+      },
+      "0.44": {
+        "P": 40,
+        "T": 47,
+        "C": 27,
+        "precision": 0.675,
+        "recall": 0.574468085106383,
+        "f1": 0.6206896551724138,
+        "false_positives": 9,
+        "missed": 16,
+        "wrong_price": 4,
+        "boundary": 1
+      }
+    },
+    "oof_v2": {
+      "0.15": {
+        "P": 623,
+        "T": 455,
+        "C": 351,
+        "precision": 0.5634028892455859,
+        "recall": 0.7714285714285715,
+        "f1": 0.6512059369202227,
+        "false_positives": 218,
+        "missed": 50,
+        "wrong_price": 54,
+        "boundary": 9
+      },
+      "0.2": {
+        "P": 578,
+        "T": 455,
+        "C": 343,
+        "precision": 0.5934256055363322,
+        "recall": 0.7538461538461538,
+        "f1": 0.6640851887705711,
+        "false_positives": 187,
+        "missed": 64,
+        "wrong_price": 48,
+        "boundary": 6
+      },
+      "0.24": {
+        "P": 538,
+        "T": 455,
+        "C": 334,
+        "precision": 0.620817843866171,
+        "recall": 0.734065934065934,
+        "f1": 0.6727089627391742,
+        "false_positives": 159,
+        "missed": 76,
+        "wrong_price": 45,
+        "boundary": 5
+      },
+      "0.28": {
+        "P": 501,
+        "T": 455,
+        "C": 327,
+        "precision": 0.6526946107784432,
+        "recall": 0.7186813186813187,
+        "f1": 0.6841004184100419,
+        "false_positives": 134,
+        "missed": 88,
+        "wrong_price": 40,
+        "boundary": 4
+      },
+      "0.32": {
+        "P": 474,
+        "T": 455,
+        "C": 318,
+        "precision": 0.6708860759493671,
+        "recall": 0.6989010989010989,
+        "f1": 0.6846071044133477,
+        "false_positives": 121,
+        "missed": 102,
+        "wrong_price": 35,
+        "boundary": 2
+      },
+      "0.36": {
+        "P": 440,
+        "T": 455,
+        "C": 304,
+        "precision": 0.6909090909090909,
+        "recall": 0.6681318681318681,
+        "f1": 0.6793296089385474,
+        "false_positives": 104,
+        "missed": 119,
+        "wrong_price": 32,
+        "boundary": 2
+      },
+      "0.4": {
+        "P": 410,
+        "T": 455,
+        "C": 290,
+        "precision": 0.7073170731707317,
+        "recall": 0.6373626373626373,
+        "f1": 0.6705202312138728,
+        "false_positives": 90,
+        "missed": 135,
+        "wrong_price": 30,
+        "boundary": 2
+      },
+      "0.44": {
+        "P": 386,
+        "T": 455,
+        "C": 276,
+        "precision": 0.7150259067357513,
+        "recall": 0.6065934065934065,
+        "f1": 0.6563614744351962,
+        "false_positives": 82,
+        "missed": 151,
+        "wrong_price": 28,
+        "boundary": 2
+      }
+    }
+  },
+  "control_diagnostics": {
+    "general_at_common": {
+      "Goods": 0.9025367156208278,
+      "Transport": 0.9134377576257213,
+      "Realty": 0.8424778761061947,
+      "Services": 0.6788990825688074,
+      "macro": 0.8343378579803878
+    },
+    "separate": {
+      "Goods": 0.9095816464237517,
+      "Transport": 0.9166666666666666,
+      "Realty": 0.843065693430657,
+      "Services": 0.6757990867579908,
+      "macro": 0.8362782733197666
+    }
+  },
+  "services_seeds_val": {
+    "2027": 0.7083333333333334,
+    "2028": 0.6382978723404256,
+    "2029": 0.6521739130434783,
+    "2030": 0.6236559139784946,
+    "2031": 0.6304347826086957
+  }
+}

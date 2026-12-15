@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Роль суммы в переговорах</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:22px;max-width:1060px;background:#f4f5f7;color:#202e40;font:16px/1.5 system-ui}
+h1{font-size:25px;margin:0} h2{font-size:18px;margin:0 0 18px}main{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+article,aside{background:white;border-radius:12px;padding:20px}article p{margin:0 0 12px}strong{font-size:13px;color:#52647b;display:block}
+span{white-space:pre-wrap;overflow-wrap:anywhere}mark{background:#ffe482;font-weight:700;padding:2px}
+label{display:block;font-weight:600}select,button{font:inherit;color:inherit;background:white;border:1px solid #c5cbd5;border-radius:7px;padding:8px}
+select{width:100%;margin:6px 0 14px}button{cursor:pointer}button:disabled{opacity:.45;cursor:auto}
+nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0}#progress{margin-right:auto}
+#save,#next{background:#155958;color:white}small{display:block;color:#52647b;margin:10px 0}
+@media(max-width:720px){main{grid-template-columns:1fr}body{padding:12px}}
+</style>
+<h1>Роль суммы в переговорах</h1>
+<small>Только для локальной работы. Не публикуйте этот файл. Оцените выделенный фрагмент по всему диалогу. Исходные ответы скрыты.</small>
+<nav><b id="progress"></b><button id="prev">Назад</button><button id="next">Далее</button>
+<button id="save">Скачать разметку</button><button id="restore">Открыть разметку</button>
+<input id="file" type="file" accept=".json" hidden></nav>
+<main>
+<section><!--CARDS--></section>
+<aside>
+<label for="role">Что означает число?</label>
+<select id="role">
+<option value="">Выбрать роль</option>
+<option value="offer">Предложение покупателя</option>
+<option value="counter">Встречное предложение</option>
+<option value="budget">Бюджет или предел</option>
+<option value="accept">Принятие цены</option>
+<option value="query">Запрос или уточнение цены</option>
+<option value="seller">Повтор цены продавца</option>
+<option value="reference">Чужая цена или прошлый расход</option>
+<option value="discount">Размер скидки</option>
+<option value="materials">Стоимость материалов</option>
+<option value="rate">Ставка за час или единицу</option>
+<option value="exchange">Доплата при обмене</option>
+<option value="delivery">Стоимость доставки</option>
+<option value="quantity">Количество, размер или другое число</option>
+<option value="unclear">Неоднозначно или другое</option>
+</select>
+<label for="intent">Покупатель сам готов заплатить эту сумму?</label>
+<select id="intent"><option value="">Выбрать</option><option value="yes">Да</option><option value="no">Нет</option><option value="unclear">Неясно</option></select>
+<label for="winner">Подходит ли выделенная строка как итоговый ответ?</label>
+<select id="winner"><option value="">Выбрать</option><option value="exact">Да, это максимум и границы верны</option>
+<option value="boundary">Сумма верна, границы неверны</option><option value="other">Подходит другая сумма</option>
+<option value="none">Нужно вернуть NONE</option><option value="unclear">Неясно</option></select>
+<small>В диапазоне важна верхняя граница. Учитывайте только предложения и принятие цены покупателем. Отказ продавца сам по себе не отменяет предложение.</small>
+<small>Перед закрытием скачайте разметку. В JSON сохраняются номера и выбранные категории без текстов. Для продолжения откройте сохранённый файл.</small>
+</aside>
+</main>
+<script>
+const id = name => document.getElementById(name);
+const cards = Array.from(document.querySelectorAll('article'));
+const fields = ['role','intent','winner'];
+let labels = cards.map((_,i)=>({number:i+1,role:'',intent:'',winner:''})), index=0;
+function refresh(){
+  cards.forEach((x,i)=>x.hidden=(i!==index));
+  fields.forEach(k=>id(k).value=labels[index][k]);
+  id('prev').disabled=!index;
+  id('next').disabled=index===cards.length-1;
+  const done=labels.filter(row=>fields.every(k=>row[k])).length;
+  id('progress').textContent='Пример '+(index+1)+' из '+cards.length+' · Готово '+done;
+}
+fields.forEach(k=>id(k).onchange=()=>{labels[index][k]=id(k).value;refresh()});
+id('prev').onclick=()=>{if(index>0)index--;refresh();window.scrollTo(0,0)};
+id('next').onclick=()=>{if(index+1<cards.length)index++;refresh();window.scrollTo(0,0)};
+id('save').onclick=()=>{
+  const blob=new Blob([JSON.stringify({sample:'train-roles-1',labels},null,2)],{type:'application/json'});
+  const link=document.createElement('a');link.href=URL.createObjectURL(blob);
+  link.download='roles_train.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000);
+};
+id('restore').onclick=()=>id('file').click();
+id('file').onchange=async event=>{
+  try {
+    const data=JSON.parse(await event.target.files[0].text());
+    if(data.sample!=='train-roles-1'||data.labels.length!==cards.length||
+       !data.labels.every((r,i)=>r.number===i+1&&fields.every(k=>Array.from(id(k).options).some(option=>option.value===r[k]))))throw Error();
+    if(labels.some(r=>fields.some(k=>r[k]))&&!confirm('Заменить текущие отметки данными из файла?'))return;
+    labels=data.labels.map(r=>({number:r.number,role:r.role,intent:r.intent,winner:r.winner}));
+    index=Math.max(0,labels.findIndex(row=>fields.some(k=>!row[k])));refresh();
+  }catch{alert('Нужен JSON из этой формы. Текущие отметки сохранены.')}
+  finally{event.target.value=''}
+};
+refresh();
+</script>
+</html>

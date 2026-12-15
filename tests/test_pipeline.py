@@ -7,7 +7,7 @@ from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
 from src.ensemble import CRF_PATH, MODEL_PATH
-from src.predict import predict
+from src.predict import predict_v1
 from src.preprocessing import NONE, Chat, load
 
 
@@ -29,7 +29,7 @@ class PipelineTests(unittest.TestCase):
 
     @unittest.skipUnless(
         MODEL_PATH.exists() and CRF_PATH.exists(),
-        "Сначала выполните python -m src.train",
+        "Сначала выполните python -m src.train --v1",
     )
     def test_trained_ensemble(self):
         examples = {
@@ -46,4 +46,4 @@ class PipelineTests(unittest.TestCase):
             Chat(str(i), "Goods", [{"text": t, "side": False}])
             for i, t in enumerate(examples)
         ]
-        self.assertEqual(predict(chats), list(examples.values()))
+        self.assertEqual(predict_v1(chats), list(examples.values()))
